@@ -1414,6 +1414,27 @@ img, svg, video { max-width: 100%; }
   .founder-grid { max-width: none; grid-template-columns: minmax(0, 1fr) 360px; }
   .founder-card { justify-self: end; width: 100%; }
 }
+/* ═══ Phone hero: clean white, headline + one button, photo below ═══ */
+.sub-short, .mobile-strip { display: none; }
+@media (max-width: 600px) {
+  .hero { padding: 6.2rem 6% 2rem; gap: 1.6rem; }
+  .hero-headline { font-size: 2.6rem; }
+  .hero-sub { margin-bottom: 1.4rem; }
+  .sub-long { display: none; }
+  .sub-short { display: inline; }
+  .hero-actions .btn-outline, .hero-left .hero-offer, .hero-left .hero-founder { display: none; }
+  .hero-actions .btn-primary { width: 100%; }
+  .hero-stats-row { display: none; }
+  .hero-img-main { aspect-ratio: 4 / 3; border-radius: 14px; }
+
+  .mobile-strip { display: flex; flex-direction: column; gap: 1.1rem; padding: 0.4rem 6% 2rem; background: #fff; }
+  .mobile-strip .hero-offer { margin-top: 0; align-self: flex-start; }
+  .mobile-strip-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+  .mobile-strip-stats div { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 10px; padding: 0.7rem 0.4rem; text-align: center; }
+  .mobile-strip-stats strong { display: block; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.3rem; line-height: 1; color: var(--ink); }
+  .mobile-strip-stats span { font-size: 0.7rem; color: var(--dim); }
+  .mobile-strip .hero-founder { margin-top: 0; padding-top: 1rem; }
+}
 </style>
 
 <!-- SEO Structured Data -->
@@ -1688,7 +1709,7 @@ img, svg, video { max-width: 100%; }
       <em>done properly.</em>
     </h1>
     <p class="hero-sub fi d2">
-      Residential and commercial decorating across Lancashire, Greater Manchester, the North West and Cardiff. Homes, offices, rental portfolios and managed buildings, properly prepared and cleanly finished.
+      <span class="sub-long">Residential and commercial decorating across Lancashire, Greater Manchester, the North West and Cardiff. Homes, offices, rental portfolios and managed buildings, properly prepared and cleanly finished.</span><span class="sub-short">Homes and businesses across the North West and Cardiff, properly prepared and cleanly finished.</span>
     </p>
     <div class="hero-actions fi d3">
       <a href="#contact" class="btn-primary">
@@ -1740,6 +1761,26 @@ img, svg, video { max-width: 100%; }
     </div>
   </div>
 </section>
+
+<!-- MOBILE-ONLY STRIP (moved out of the phone hero) -->
+<div class="mobile-strip">
+  <a href="#contact" class="hero-offer">
+    <span class="hero-offer-tag">Homeowners</span>
+    <span class="hero-offer-text">10% off your first job, save up to £100</span>
+  </a>
+  <div class="mobile-strip-stats">
+    <div><strong>4+</strong><span>Years trading</span></div>
+    <div><strong>50+</strong><span>Projects</span></div>
+    <div><strong>5★</strong><span>Rating</span></div>
+  </div>
+  <div class="hero-founder">
+    <img src="/images/work-interior.jpg" alt="Ibrahim Alzoubi, founder of The Final Layer" width="1086" height="1448" loading="lazy">
+    <div>
+      <div class="hero-founder-name">Ibrahim Alzoubi, Founder</div>
+      <div class="hero-founder-sub">Personally oversees every project</div>
+    </div>
+  </div>
+</div>
 
 <!-- MARQUEE -->
 <div class="marquee-wrap">
