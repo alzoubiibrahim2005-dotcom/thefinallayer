@@ -846,8 +846,6 @@ footer {
 @media (max-width: 900px) {
   .nav-links { display: none; }
   .nav-hamburger { display: flex; }
-  .sticky-call { display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 200; background: var(--purple); color: #fff; align-items: center; justify-content: center; gap: 0.6rem; padding: 1rem 2rem; font-weight: 600; font-size: 1rem; text-decoration: none; letter-spacing: 0.01em; }
-  body { padding-bottom: 62px; }
   .about-grid { grid-template-columns: 1fr; gap: 3rem; }
   .about-img-wrap { max-width: 440px; }
   .trust-strip { grid-template-columns: repeat(2, 1fr); }
@@ -1227,6 +1225,189 @@ footer {
     transform: rotate(-45deg) translateY(-2px);
   }
 }
+
+/* ═══ 2026 REFRESH ADDITIONS ═══ */
+.nav-mobile-actions { display: none; align-items: center; gap: 0.6rem; }
+.nav-mobile-call { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--border-mid); color: var(--ink); }
+.nav-mobile-quote { background: var(--purple); color: #fff; text-decoration: none; font-size: 0.85rem; font-weight: 500; padding: 0.6rem 1rem; border-radius: 8px; white-space: nowrap; }
+
+.hero-headline { font-size: clamp(2.8rem, 5vw, 5.2rem); }
+.hero-sub { max-width: 470px; }
+.hero-audience { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2rem; }
+.hero-audience span { font-size: 0.75rem; color: var(--muted); border: 1px solid var(--border-mid); border-radius: 100px; padding: 0.3rem 0.8rem; background: #fff; }
+.hero-img-main { max-width: 480px; }
+.hero-stats-row { max-width: 480px; }
+
+/* Sectors */
+.sectors-section { background: var(--bg-soft); }
+.sectors-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.sector-card { background: var(--bg); padding: 1.8rem 1.6rem; }
+.sector-card .service-icon { margin-bottom: 1rem; }
+.commercial-panel { margin-top: 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; background: var(--ink); color: #fff; border-radius: 14px; padding: 2rem 2.2rem; }
+.commercial-panel-title { font-family: 'DM Serif Display', serif; font-size: 1.5rem; margin-bottom: 0.8rem; }
+.commercial-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 2rem; }
+.commercial-list li { font-size: 0.88rem; color: rgba(255,255,255,0.78); padding-left: 1.3rem; position: relative; }
+.commercial-list li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; border-radius: 50%; background: var(--purple-light); }
+.commercial-panel .btn-primary { flex-shrink: 0; }
+
+/* Pricing commercial row */
+.price-commercial { margin-top: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; border: 1px dashed var(--purple-border); background: var(--purple-dim); border-radius: 14px; padding: 1.5rem 1.8rem; }
+.price-commercial-text { font-size: 0.92rem; color: var(--ink); max-width: 620px; }
+.price-commercial .btn-outline { flex-shrink: 0; background: #fff; }
+
+/* Founder */
+.founder-section { background: var(--bg-soft); border-top: 1px solid var(--border); }
+.founder-grid { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: clamp(2.5rem, 6vw, 6rem); align-items: center; max-width: 1080px; }
+.founder-copy h2 { font-family: 'DM Serif Display', serif; font-size: clamp(2rem, 3.4vw, 3rem); font-weight: 400; line-height: 1.15; margin-bottom: 1.4rem; }
+.founder-copy h2 em { font-style: italic; color: var(--purple); }
+.founder-copy p { color: var(--muted); font-size: 0.98rem; line-height: 1.8; margin-bottom: 1rem; max-width: 600px; }
+.founder-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.8rem; }
+.founder-point { border-top: 1px solid var(--border-mid); padding-top: 0.9rem; }
+.founder-point strong { display: block; font-weight: 500; font-size: 0.9rem; color: var(--ink); }
+.founder-point span { font-size: 0.8rem; color: var(--muted); }
+.founder-card { background: var(--bg); border: 1px solid var(--border); border-radius: 16px; padding: 1.25rem; text-align: center; }
+.founder-photo { width: 100%; aspect-ratio: 1 / 1; border-radius: 12px; overflow: hidden; margin-bottom: 1rem; background: var(--bg-mid); }
+.founder-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; display: block; }
+.founder-name { font-weight: 500; color: var(--ink); }
+.founder-role { font-size: 0.8rem; color: var(--purple); margin-top: 0.1rem; }
+.founder-area { font-size: 0.76rem; color: var(--dim); margin-top: 0.35rem; }
+
+/* Form extras */
+.form-chip-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.form-chip { position: relative; cursor: pointer; }
+.form-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.form-chip span { display: inline-block; font-size: 0.82rem; color: var(--ink); border: 1px solid var(--border-mid); border-radius: 100px; padding: 0.5rem 0.95rem; transition: border-color 0.2s, background 0.2s; }
+.form-chip:hover span { border-color: var(--purple-border); }
+.form-chip input:checked + span { border-color: var(--purple); background: var(--purple-dim); color: var(--purple); font-weight: 500; }
+.form-chip input:focus-visible + span, .form-option-card:has(input:focus-visible) { outline: 2px solid var(--purple); outline-offset: 2px; }
+.org-fields { display: flex; flex-direction: column; gap: 1.1rem; }
+.org-fields[hidden] { display: none; }
+.form-check { display: flex; align-items: center; gap: 0.55rem; font-size: 0.84rem; color: var(--ink); cursor: pointer; }
+.form-check input { width: 16px; height: 16px; accent-color: var(--purple); }
+
+/* SEO blocks (replaces inline styles, now responsive) */
+.seo-block { background: #F4F3F0; border-top: 1px solid rgba(0,0,0,0.07); padding: 5rem 5%; }
+.seo-block-cities { padding-top: 4rem; }
+.seo-inner { max-width: 960px; margin: 0 auto; }
+.seo-label { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.71rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--purple); margin-bottom: 1.5rem; }
+.seo-label::before { content: ''; display: block; width: 16px; height: 1px; background: var(--purple); }
+.seo-card { background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 14px; padding: 2rem; margin-bottom: 1.5rem; }
+.seo-card-lg { padding: 2.5rem; border-radius: 16px; }
+.seo-card h2 { font-family: 'DM Serif Display', serif; font-size: 1.2rem; font-weight: 400; color: var(--ink); margin-bottom: 0.75rem; line-height: 1.25; }
+.seo-card p, .seo-lead { color: var(--muted); font-size: 0.9rem; line-height: 1.8; }
+.seo-card strong, .seo-lead strong { color: var(--ink); font-weight: 500; }
+.seo-h2-lg, .seo-card .seo-h2-lg { font-family: 'DM Serif Display', serif; font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 400; color: var(--ink); line-height: 1.2; margin-bottom: 1rem; }
+.seo-h2-lg em { font-style: italic; color: var(--purple); }
+.seo-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.seo-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; }
+.seo-pills a, .seo-pills span { background: #F4F3F0; border: 1px solid rgba(0,0,0,0.08); border-radius: 20px; padding: 0.3rem 0.85rem; font-size: 0.8rem; color: var(--ink); font-weight: 500; text-decoration: none; }
+.seo-pills .hl { background: var(--purple-dim); border-color: var(--purple-border); color: var(--purple); }
+.seo-towns { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin: 2rem 0; }
+.seo-towns > * { background: #fff; border: 1px solid rgba(107,70,245,0.12); border-left: 3px solid var(--purple); border-radius: 10px; padding: 1.25rem 1.5rem; text-decoration: none; display: block; }
+.seo-towns strong { display: block; font-weight: 500; color: var(--ink); font-size: 0.9rem; margin-bottom: 0.3rem; }
+.seo-towns span { display: block; color: var(--muted); font-size: 0.82rem; line-height: 1.6; }
+.seo-lead { margin-bottom: 1.5rem; max-width: 720px; }
+.seo-ctas { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.5rem; }
+
+/* Mobile refinements */
+@media (max-width: 1024px) {
+  .hero-img-main { max-width: 100%; aspect-ratio: 16 / 10; }
+  .hero-right { flex-direction: column; align-items: stretch; width: 100%; }
+  .hero-stats-row { max-width: 100%; }
+  .sectors-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 900px) {
+  .nav-mobile-actions { display: flex; }
+  nav { padding: 0.9rem 5%; }
+  .nav-logo svg { height: 32px; }
+  .mobile-menu { top: 64px; }
+  .commercial-panel { flex-direction: column; align-items: flex-start; }
+  .founder-grid { grid-template-columns: 1fr; }
+  .founder-card { display: grid; grid-template-columns: 96px 1fr; grid-template-rows: auto auto auto; column-gap: 1rem; text-align: left; align-items: center; padding: 1rem; max-width: 420px; order: -1; }
+  .founder-photo { grid-row: 1 / 4; margin-bottom: 0; border-radius: 10px; }
+  .price-commercial { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 600px) {
+  section, .seo-block { padding: 3.5rem 6%; }
+  .hero { padding: 6.5rem 6% 2.5rem; gap: 2rem; }
+  .hero-headline { font-size: 2.45rem; line-height: 1.08; margin-bottom: 1.2rem; }
+  .hero-badge { font-size: 0.66rem; margin-bottom: 1.2rem; line-height: 1.5; }
+  .hero-sub { font-size: 0.98rem; line-height: 1.7; }
+  .hero-actions { flex-direction: column; align-items: stretch; gap: 0.7rem; }
+  .hero-actions .btn-primary, .hero-actions .btn-outline { justify-content: center; padding: 0.95rem 1.4rem; font-size: 0.95rem; }
+  .hero-audience { margin-top: 1.4rem; }
+  .hero-img-main { aspect-ratio: 4 / 3; border-radius: 14px; }
+  .nav-mobile-quote { padding: 0.55rem 0.85rem; font-size: 0.8rem; }
+  .nav-mobile-call { width: 38px; height: 38px; }
+  .trust-strip { grid-template-columns: 1fr 1fr; }
+  .trust-item { padding: 1.1rem 1rem; }
+  .sectors-grid { grid-template-columns: 1fr; }
+  .sector-card { padding: 1.4rem 1.3rem; }
+  .commercial-panel { padding: 1.6rem 1.4rem; }
+  .commercial-list { grid-template-columns: 1fr; }
+  .commercial-panel .btn-primary { width: 100%; justify-content: center; }
+  .founder-points { grid-template-columns: 1fr; gap: 0.6rem; }
+  .seo-2col { grid-template-columns: 1fr; gap: 0; }
+  .seo-card, .seo-card-lg { padding: 1.5rem; }
+  .contact-form-wrap { padding: 1.3rem; }
+  .form-option-grid { grid-template-columns: 1fr; }
+  .work-header, .how-header { margin-bottom: 2rem; }
+  .price-commercial .btn-outline { width: 100%; justify-content: center; }
+  .seo-ctas a { flex: 1 1 100%; justify-content: center; }
+}
+@media (max-width: 380px) {
+  .nav-mobile-call { display: none; }
+  .hero-headline { font-size: 2.15rem; }
+}
+.google-badge { display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 1.2rem; text-decoration: none; border: 1px solid var(--border-mid); border-radius: 100px; padding: 0.45rem 1rem; background: #fff; }
+.google-badge-score { font-weight: 600; color: var(--ink); }
+.google-badge-stars { color: #F5B400; letter-spacing: 1px; font-size: 0.9rem; }
+.google-badge-text { font-size: 0.8rem; color: var(--muted); }
+.testi-grid-4 { grid-template-columns: repeat(2, 1fr) !important; }
+@media (max-width: 900px) { .testi-grid-4 { grid-template-columns: 1fr !important; } }
+@media (max-width: 700px) {
+  .work-stages { grid-template-columns: 1fr !important; gap: 2rem; }
+  .service-card { padding: 1.5rem 1.4rem; }
+}
+.footer-links { flex-wrap: wrap; row-gap: 0.6rem; }
+@media (max-width: 600px) { footer { text-align: center; } .footer-links { justify-content: center; gap: 0.6rem 1.2rem; } }
+.hero-founder { display: flex; align-items: center; gap: 0.85rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); max-width: 420px; }
+.hero-founder img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: center 15%; flex-shrink: 0; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--purple-border); }
+.hero-founder-name { font-size: 0.9rem; font-weight: 500; color: var(--ink); }
+.hero-founder-sub { font-size: 0.8rem; color: var(--muted); }
+@media (max-width: 600px) { .hero-founder { margin-top: 1.5rem; padding-top: 1.2rem; } .hero-founder img { width: 46px; height: 46px; } }
+/* Equal-height process cards */
+.how-steps { align-items: stretch; }
+.how-step { display: flex; flex-direction: column; }
+.how-connector { align-self: start; }
+@media (max-width: 900px) { .how-connector { align-self: center; } }
+/* Price cards: same colour for all, one consistent hover */
+.price-card, .price-card-featured { background: var(--bg) !important; transition: background 0.2s; position: relative; }
+.price-card:hover, .price-card-featured:hover { background: #F7F5FF !important; }
+.price-card-featured::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--purple); }
+/* New customer offer */
+.hero-offer { display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 1.4rem; text-decoration: none; background: var(--purple-dim); border: 1px solid var(--purple-border); border-radius: 100px; padding: 0.35rem 0.9rem 0.35rem 0.35rem; }
+.hero-offer-tag { background: var(--purple); color: #fff; font-size: 0.72rem; font-weight: 500; border-radius: 100px; padding: 0.25rem 0.65rem; white-space: nowrap; }
+.hero-offer-text { font-size: 0.85rem; font-weight: 500; color: var(--ink); }
+.price-offer { margin-top: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; background: var(--purple); color: #fff; border-radius: 14px; padding: 1.5rem 1.8rem; }
+.price-offer-title { font-family: 'DM Serif Display', serif; font-size: 1.5rem; line-height: 1.2; margin-bottom: 0.3rem; }
+.price-offer-text { font-size: 0.9rem; color: rgba(255,255,255,0.85); max-width: 560px; }
+.price-offer .btn-primary { background: #fff; color: var(--purple); flex-shrink: 0; }
+.form-offer-note { font-size: 0.82rem; color: var(--purple); background: var(--purple-dim); border-radius: 8px; padding: 0.6rem 0.8rem; }
+@media (max-width: 900px) { .price-offer { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 600px) { .hero-offer { margin-top: 1.1rem; } .hero-offer-text { font-size: 0.8rem; } .price-offer { padding: 1.4rem; } .price-offer .btn-primary { width: 100%; justify-content: center; } }
+.form-offer-note[hidden] { display: none; }
+/* Lock the page horizontally on phones (no sideways wobble) */
+html, body { max-width: 100%; overflow-x: hidden; }
+@supports (overflow: clip) { html, body { overflow-x: clip; } }
+body { overscroll-behavior-x: none; }
+img, svg, video { max-width: 100%; }
+/* Logo: cropped to its artwork so it reads larger */
+.nav-logo svg { height: 42px; }
+@media (max-width: 900px) { .nav-logo svg { height: 38px; } }
+@media (max-width: 380px) { .nav-logo svg { height: 34px; } }
+.footer-logo svg { height: 40px; width: auto; }
+@media (max-width: 900px) { .mobile-menu { top: 66px; } }
 </style>
 
 <!-- SEO Structured Data -->
@@ -1241,7 +1422,7 @@ footer {
       "alternateName": "The Final Layer Painter & Decorator",
       "description": "Professional painter and decorator based in Manchester, serving Manchester, Salford, Bolton, Bury, Preston and across Lancashire. Specialising in interior painting, exterior painting, wallpaper hanging, feature walls, woodwork and commercial decoration.",
       "url": "https://thefinallayer.uk",
-      "telephone": "+447386404885",
+      "telephone": "+447307265665",
       "email": "info@thefinallayer.uk",
       "founder": {
         "@type": "Person",
@@ -1283,7 +1464,7 @@ footer {
       ],
       "sameAs": [
         "https://www.instagram.com/thefinallayer.uk",
-        "https://wa.me/447386404885"
+        "https://wa.me/447307265665"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -1391,11 +1572,11 @@ footer {
         "@id": "https://thefinallayer.uk/#business"
       },
       "url": "https://thefinallayer.uk",
-      "telephone": "+447386404885",
+      "telephone": "+447307265665",
       "email": "info@thefinallayer.uk",
       "sameAs": [
         "https://www.instagram.com/thefinallayer.uk",
-        "https://wa.me/447386404885"
+        "https://wa.me/447307265665"
       ]
     },
     {
@@ -1441,8 +1622,8 @@ footer {
 
 <!-- NAV -->
 <nav>
-  <a href="#" class="nav-logo">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" width="520" height="180">
+  <a href="#" class="nav-logo" aria-label="The Final Layer home">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="12 24 426 134" width="426" height="134">
       <defs><style>@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=DM+Sans:wght@400;500&amp;display=swap');</style></defs>
       <rect x="18" y="72" width="108" height="10" rx="5" fill="#E8E2FD"/>
       <rect x="18" y="56" width="88" height="10" rx="5" fill="#C4B5FB"/>
@@ -1452,86 +1633,99 @@ footer {
       <path d="M110 94 Q116 104 122 94" fill="#6B46F5"/>
       <text x="148" y="72" font-family="'DM Serif Display', Georgia, serif" font-size="42" font-weight="400" font-style="italic" fill="#17171A" letter-spacing="-0.5">The Final</text>
       <text x="148" y="116" font-family="'DM Serif Display', Georgia, serif" font-size="52" font-weight="400" fill="#6B46F5" letter-spacing="-1">Layer</text>
-      <text x="149" y="142" font-family="'DM Sans', Arial, sans-serif" font-size="13" font-weight="500" fill="#9A9997" letter-spacing="2.5">PAINTER &amp; DECORATOR</text>
+      <text x="149" y="142" font-family="'DM Sans', Arial, sans-serif" font-size="13" font-weight="500" fill="#9A9997" letter-spacing="2.5">PAINTING &amp; DECORATING</text>
       <line x1="149" y1="152" x2="430" y2="152" stroke="#6B46F5" stroke-width="1" opacity="0.3"/>
     </svg>
   </a>
   <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#work">Work</a></li>
     <li><a href="#services">Services</a></li>
+    <li><a href="#sectors">Commercial</a></li>
+    <li><a href="#work">Our work</a></li>
     <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#about">About</a></li>
     <li><a href="/blog">Blog</a></li>
-    <li><a href="https://www.instagram.com/thefinallayer.uk?igsh=MWx1NmhwdDFrY3JpMg==" target="_blank" rel="noopener" aria-label="Instagram" style="display:flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
-    <li><a href="tel:+447386404885" class="nav-phone"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.06 12a19.8 19.8 0 0 1-3-8.59A2 2 0 0 1 3.05 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.09 8.9a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.71A2 2 0 0 1 22 15.92z"/></svg>07386 404 885</a></li>
+    <li><a href="tel:+447307265665" class="nav-phone"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.06 12a19.8 19.8 0 0 1-3-8.59A2 2 0 0 1 3.05 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.09 8.9a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.71A2 2 0 0 1 22 15.92z"/></svg>07307 265665</a></li>
     <li><a href="#contact" class="nav-cta">Get a quote</a></li>
   </ul>
-  <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
+  <div class="nav-mobile-actions">
+    <a href="tel:+447307265665" class="nav-mobile-call" aria-label="Call The Final Layer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.06 12a19.8 19.8 0 0 1-3-8.59A2 2 0 0 1 3.05 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.09 8.9a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.71A2 2 0 0 1 22 15.92z"/></svg></a>
+    <a href="#contact" class="nav-mobile-quote">Get a quote</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </nav>
 
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
-  <a href="#about" class="mobile-link">About</a>
-  <a href="#work" class="mobile-link">Work</a>
   <a href="#services" class="mobile-link">Services</a>
+  <a href="#sectors" class="mobile-link">Commercial</a>
+  <a href="#work" class="mobile-link">Our work</a>
   <a href="#pricing" class="mobile-link">Pricing</a>
+  <a href="#about" class="mobile-link">About</a>
   <a href="/blog" class="mobile-link">Blog</a>
   <a href="https://www.instagram.com/thefinallayer.uk?igsh=MWx1NmhwdDFrY3JpMg==" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:0.6rem;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+  <a href="tel:+447307265665" class="mobile-link">Call 07307 265665</a>
   <a href="#contact" class="mobile-cta">Get a free quote</a>
 </div>
 
-<!-- HERO -->
 <main>
+<!-- HERO -->
 <section class="hero">
   <div class="hero-bg"></div>
   <div class="hero-rule"></div>
 
-  <!-- Left copy -->
   <div class="hero-left">
-    <div class="hero-badge fi">Painter & Decorator · Manchester, Lancashire, Preston & Leeds</div>
+    <div class="hero-badge fi">Painting &amp; Decorating Contractors · North West &amp; Cardiff</div>
     <h1 class="hero-headline fi d1">
-      You deal with<br>
-      <em>me</em> — start<br>
-      to finish.
+      Painting &amp; decorating,<br>
+      <em>done properly.</em>
     </h1>
     <p class="hero-sub fi d2">
-      No call centres, no middlemen, no markup for someone else's sales team. Just skilled hands, honest prices, and your number saved in my phone.
+      Residential and commercial decorating across Lancashire, Greater Manchester, the North West and Cardiff. Homes, offices, rental portfolios and managed buildings, properly prepared and cleanly finished.
     </p>
     <div class="hero-actions fi d3">
       <a href="#contact" class="btn-primary">
         Get a free quote
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
-      <a href="#compare" class="btn-ghost">
-        Why hire direct
-        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <a href="tel:+447307265665" class="btn-outline">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.06 12a19.8 19.8 0 0 1-3-8.59A2 2 0 0 1 3.05 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.09 8.9a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.71A2 2 0 0 1 22 15.92z"/></svg>
+        07307 265665
       </a>
+    </div>
+    <a href="#contact" class="hero-offer fi d3">
+      <span class="hero-offer-tag">Homeowners</span>
+      <span class="hero-offer-text">10% off your first job, save up to £100</span>
+    </a>
+    <div class="hero-founder fi d3">
+      <img src="/images/work-interior.jpg" alt="Ibrahim Alzoubi, founder of The Final Layer" width="1086" height="1448">
+      <div>
+        <div class="hero-founder-name">Ibrahim Alzoubi, Founder</div>
+        <div class="hero-founder-sub">Personally oversees every project</div>
+      </div>
     </div>
   </div>
 
-  <!-- Right image -->
   <div class="hero-right fi d2">
     <div class="hero-img-main">
       <img
         src="/images/hero.png"
-        alt="Professional painter and decorator at work in Manchester — The Final Layer"
+        alt="The Final Layer decorator spraying a wall during a professional painting project"
         loading="eager"
         fetchpriority="high"
         width="1176"
         height="1338"
       />
-
     </div>
     <div class="hero-stats-row">
       <div class="hero-stat">
         <div class="hero-stat-num">4+</div>
-        <div class="hero-stat-label">Years experience</div>
+        <div class="hero-stat-label">Years trading</div>
       </div>
       <div class="hero-stat">
         <div class="hero-stat-num">50+</div>
-        <div class="hero-stat-label">Jobs completed</div>
+        <div class="hero-stat-label">Projects completed</div>
       </div>
       <div class="hero-stat">
         <div class="hero-stat-num">5★</div>
@@ -1546,317 +1740,246 @@ footer {
   <div class="marquee-track">
     <span class="marquee-item"><span class="marquee-dot"></span>Interior Painting</span>
     <span class="marquee-item"><span class="marquee-dot"></span>Exterior Painting</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Feature Walls</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Commercial Decorating</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Rental &amp; HMO Turnarounds</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Insurance Repair Work</span>
     <span class="marquee-item"><span class="marquee-dot"></span>Wallpaper Hanging</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Commercial Spaces</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Woodwork & Trims</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Fair & Transparent Pricing</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Manchester & Lancashire</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>New Build Finishing</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>North West &amp; Cardiff</span>
     <span class="marquee-item"><span class="marquee-dot"></span>Interior Painting</span>
     <span class="marquee-item"><span class="marquee-dot"></span>Exterior Painting</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Feature Walls</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Commercial Decorating</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Rental &amp; HMO Turnarounds</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Insurance Repair Work</span>
     <span class="marquee-item"><span class="marquee-dot"></span>Wallpaper Hanging</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Commercial Spaces</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Woodwork & Trims</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Fair & Transparent Pricing</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Manchester & Lancashire</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>New Build Finishing</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>North West &amp; Cardiff</span>
   </div>
 </div>
-
 
 <!-- TRUST STRIP -->
 <div class="trust-strip">
   <div class="trust-item">
-    <div class="trust-title">Direct communication</div>
-    <div class="trust-sub">No call centre, no sales team</div>
+    <div class="trust-title">Fully insured</div>
+    <div class="trust-sub">£1 million public liability cover</div>
   </div>
   <div class="trust-item">
-    <div class="trust-title">One project focus</div>
-    <div class="trust-sub">Careful work from start to finish</div>
+    <div class="trust-title">Written quotes</div>
+    <div class="trust-sub">Clear scope, price agreed before work starts</div>
   </div>
   <div class="trust-item">
-    <div class="trust-title">Clear quotation</div>
-    <div class="trust-sub">Transparent labour and material costs</div>
+    <div class="trust-title">One point of contact</div>
+    <div class="trust-sub">A direct line from quote to handover</div>
   </div>
   <div class="trust-item">
-    <div class="trust-title">Clean finish</div>
-    <div class="trust-sub">Prep, protection and tidy handover</div>
+    <div class="trust-title">Clean, protected sites</div>
+    <div class="trust-sub">Prep, protection and a tidy handover</div>
   </div>
 </div>
-
-<!-- ABOUT -->
-<section id="about" class="about-section">
-  <div class="about-grid">
-    <!-- Image column -->
-    <div class="about-img-wrap fi">
-      <div class="about-img">
-        <img
-          src="/images/work-interior.jpg"
-          alt="Painter and decorator at work on a wall"
-          loading="lazy"
-          width="1086"
-          height="1448"
-        />
-      </div>
-    </div>
-
-    <!-- Copy column -->
-    <div class="about-copy fi d1">
-      <div class="section-label">About me</div>
-      <h2>
-        Hi — I do this <em>myself.</em>
-      </h2>
-      <p>
-        My name is Ibrahim Alzoubi. I've been painting and decorating homes and businesses across Manchester and Lancashire for over 4 years. <strong>When you book me, you get me</strong> — not a subcontractor, not an apprentice, not whoever happened to be free that week.
-      </p>
-      <p>
-        I keep my prices fair because I don't carry the overheads of a big operation. No office, no sales team, no Google Ads budget to recover. You pay for skilled work, and that's it.
-      </p>
-      <p>
-        When a project needs extra hands, I bring in trusted people I've worked alongside for years — so the quality stays the same regardless of scale. But you always deal with me directly.
-      </p>
-      <p>
-        You get my personal number from day one. You can text me. I reply.
-      </p>
-
-      <div class="about-signature">
-        <div class="about-avatar">IA</div>
-        <div>
-          <div class="about-sig-name">Ibrahim Alzoubi</div>
-          <div class="about-sig-title">Founder · The Final Layer · Manchester & Lancashire</div>
-        </div>
-      </div>
-
-      <div class="about-promises">
-        <div class="promise-item">
-          <div class="promise-icon">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.06 12a19.8 19.8 0 0 1-3-8.59 2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.09 8.09a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.9.35 1.85.58 2.81.71A2 2 0 0 1 22 14.92Z"/></svg>
-          </div>
-          <div>
-            <div class="promise-title">Direct line, always</div>
-            <div class="promise-desc">My personal number from day one — questions, changes, updates go straight to me.</div>
-          </div>
-        </div>
-        <div class="promise-item">
-          <div class="promise-icon">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 1 0 0 7h5a3.5 3.5 0 1 1 0 7H6"/></svg>
-          </div>
-          <div>
-            <div class="promise-title">Fair prices, nothing hidden</div>
-            <div class="promise-desc">You pay for labour and materials only — no company overhead passed onto your invoice.</div>
-          </div>
-        </div>
-        <div class="promise-item">
-          <div class="promise-icon">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-          </div>
-          <div>
-            <div class="promise-title">My reputation on every finish</div>
-            <div class="promise-desc">Every job matters to me personally — my next booking depends on the quality of this one.</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COMPARE -->
-<section id="compare" class="compare-section">
-
-  <!-- Title header -->
-  <div class="compare-intro">
-    <div class="section-label fi">The details</div>
-    <h2 class="fi d1">Hiring <em>direct</em><br>vs. a big company.</h2>
-    <p class="fi d2">Every point that matters when you're inviting someone into your home.</p>
-  </div>
-
-  <!-- The "not just a number" contrast block -->
-  <div class="not-a-number-wrap fi" style="margin-top:3rem;">
-    <div class="nan-side nan-bad">
-      <div class="nan-label nan-label-bad">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        With a big company
-      </div>
-      <p class="nan-headline">You're one client<br>on a long list.</p>
-      <p class="nan-body">They're juggling dozens of jobs at once. You get whoever's free, whenever they can fit you in. If something's not right, you raise a complaint and wait. You're a booking reference, not a person.</p>
-    </div>
-    <div class="nan-divider">
-      <div class="nan-vs">vs</div>
-    </div>
-    <div class="nan-side nan-good">
-      <div class="nan-label nan-label-good">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-        Working with me
-      </div>
-      <p class="nan-headline">When I take your<br>project, it's <em>yours.</em></p>
-      <p class="nan-body">I take on one project at a time. While I'm working on your home, that's the only thing I'm focused on. No other jobs pulling my attention, no cutting corners to get to the next client. You get my full concentration — from the first visit to the final layer.</p>
-    </div>
-  </div>
-
-  <!-- Bottom: detail table -->
-  <div class="compare-wrap fi" style="margin-top:3.5rem;">
-    <table class="compare-table">
-      <thead>
-        <tr>
-          <th class="col-topic">What matters</th>
-          <th class="col-ib">Ibrahim · The Final Layer</th>
-          <th class="col-co">Big decorating company</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="col-topic">Who you deal with</td>
-          <td class="col-ib"><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>One person, start to finish</span></td>
-          <td class="col-co"><span class="crx"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Sales team, then whoever's free</span></td>
-        </tr>
-        <tr>
-          <td class="col-topic">Pricing</td>
-          <td class="col-ib"><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Clear quote, no hidden costs</span></td>
-          <td class="col-co"><span class="crx"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Higher rates to cover overheads</span></td>
-        </tr>
-        <tr>
-          <td class="col-topic">Attention to your job</td>
-          <td class="col-ib"><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>One project at a time, full focus</span></td>
-          <td class="col-co"><span class="crx"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Juggling multiple jobs at once</span></td>
-        </tr>
-        <tr>
-          <td class="col-topic">Communication</td>
-          <td class="col-ib"><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Direct — call, text or WhatsApp</span></td>
-          <td class="col-co"><span class="crx"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Through a call centre or admin</span></td>
-        </tr>
-        <tr>
-          <td class="col-topic">If something needs fixing</td>
-          <td class="col-ib"><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Sorted directly, no back and forth</span></td>
-          <td class="col-co"><span class="crx"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Raise a complaint and wait</span></td>
-        </tr>
-        <tr>
-          <td class="col-topic">Clean-up</td>
-          <td class="col-ib"><span class="chk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Full tidy-up, every time</span></td>
-          <td class="col-co"><span class="crx"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Varies by crew</span></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="compare-note fi">Prices are confirmed before work starts — no surprises.</p>
-
-</section>
-
 
 <!-- SERVICES -->
 <section id="services" class="services-section">
   <div class="services-header">
     <div>
       <div class="section-label fi">Services</div>
-      <h2 class="fi d1">Careful decorating for homes and businesses.</h2>
+      <h2 class="fi d1">Decorating for homes and businesses.</h2>
     </div>
-    <p class="services-intro fi d1">From preparation to the final coat, every service is handled with the same focus: clean lines, protected spaces and a finish that feels considered.</p>
+    <p class="services-intro fi d1">From preparation to the final coat, every service follows the same standard: clean lines, protected spaces and a finish that lasts.</p>
   </div>
 
   <div class="services-grid">
     <div class="service-card fi">
       <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
       <div class="service-title">Interior Painting</div>
-      <div class="service-desc">Walls, ceilings, trims and woodwork painted with proper preparation, sharp edges and a clean finish throughout the room.</div>
+      <div class="service-desc">Walls, ceilings, trims and woodwork, with proper preparation, sharp edges and a clean finish throughout.</div>
     </div>
-
     <div class="service-card fi d1">
       <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M3 7l9-4 9 4M5 7v14M19 7v14M9 11h6M9 16h6"/></svg></div>
       <div class="service-title">Exterior Painting</div>
-      <div class="service-desc">Durable exterior finishes for doors, frames, render, brick and timber, using weather-suitable products and careful surface preparation.</div>
+      <div class="service-desc">Durable finishes for doors, frames, render, brick and timber, using weather-suitable products and careful surface preparation.</div>
     </div>
-
     <div class="service-card fi">
       <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M8 3v18M2 9h6M2 15h6"/></svg></div>
-      <div class="service-title">Wallpaper & Feature Walls</div>
-      <div class="service-desc">Wallpaper hanging, feature walls and accent finishes with careful alignment, clean seams and a balanced result for the space.</div>
+      <div class="service-title">Wallpaper &amp; Feature Walls</div>
+      <div class="service-desc">Wallpaper hanging, feature walls and accent finishes with careful alignment and clean seams.</div>
     </div>
-
     <div class="service-card fi d1">
       <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 17l10-10 10 10M5 14l4-4M13 14l4-4"/></svg></div>
-      <div class="service-title">Commercial Decoration</div>
-      <div class="service-desc">Reliable decorating for offices, rentals, shops and small commercial spaces, planned around your schedule with minimal disruption.</div>
+      <div class="service-title">Spray Finishing</div>
+      <div class="service-desc">Airless spraying for large areas, new builds and commercial units, for a fast, even finish across big surfaces.</div>
     </div>
   </div>
 </section>
 
-
-<!-- BIG PROJECTS / COMMERCIAL -->
-<section id="commercial" class="services-section">
+<!-- SECTORS / COMMERCIAL -->
+<section id="sectors" class="services-section sectors-section">
   <div class="services-header">
     <div>
-      <div class="section-label fi">Bigger projects</div>
-      <h2 class="fi d1">From single rooms to whole properties.</h2>
+      <div class="section-label fi">Who we work with</div>
+      <h2 class="fi d1">From single rooms to whole buildings.</h2>
     </div>
-    <p class="services-intro fi d1">Whole-property refurbishments, new builds, commercial units and rental portfolios — scoped properly, planned around your timeline, and finished to the same standard as every job I take on.</p>
+    <p class="services-intro fi d1">We work for homeowners and organisations alike. Commercial jobs are scoped properly, planned around your occupants and finished to the same standard every time.</p>
   </div>
 
-  <div class="services-grid">
-    <div class="service-card fi">
-      <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
-      <div class="service-title">Whole-property projects</div>
-      <div class="service-desc">Multiple rooms or full homes, sequenced and finished room by room to one consistent standard throughout.</div>
-    </div>
-
-    <div class="service-card fi d1">
-      <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l8-4 8 4v14M9 21v-6h6v6"/></svg></div>
-      <div class="service-title">New builds & renovations</div>
-      <div class="service-desc">Working alongside builders and other trades on new-build finishing, renovations and post-construction touch-ups.</div>
-    </div>
-
-    <div class="service-card fi">
-      <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9M15 21V9"/></svg></div>
-      <div class="service-title">Commercial & retail spaces</div>
-      <div class="service-desc">Offices, shops and other commercial units, scheduled flexibly around your business hours to limit disruption.</div>
-    </div>
-
-    <div class="service-card fi d1">
+  <div class="sectors-grid">
+    <div class="sector-card fi">
       <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
-      <div class="service-title">Rental portfolios & landlords</div>
-      <div class="service-desc">Multiple units, HMOs and turnaround jobs between tenancies, kept to a schedule that works around your lettings.</div>
+      <div class="service-title">Homeowners</div>
+      <div class="service-desc">Single rooms to full-house repaints, inside and out.</div>
+    </div>
+    <div class="sector-card fi d1">
+      <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+      <div class="service-title">Landlords &amp; letting agents</div>
+      <div class="service-desc">Between-tenancy turnarounds, HMOs and rental portfolios on a set schedule.</div>
+    </div>
+    <div class="sector-card fi d2">
+      <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 6h1M14 6h1M9 10h1M14 10h1M9 14h1M14 14h1M10 22v-4h4v4"/></svg></div>
+      <div class="service-title">Property &amp; facilities managers</div>
+      <div class="service-desc">Communal areas, stairwells and planned maintenance across managed buildings.</div>
+    </div>
+    <div class="sector-card fi">
+      <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+      <div class="service-title">Insurance repair work</div>
+      <div class="service-desc">Redecoration after water, fire or impact damage, with clear quotes for claims.</div>
+    </div>
+    <div class="sector-card fi d1">
+      <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9M15 21V9"/></svg></div>
+      <div class="service-title">Offices &amp; retail</div>
+      <div class="service-desc">Work scheduled around opening hours to keep disruption to a minimum.</div>
+    </div>
+    <div class="sector-card fi d2">
+      <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l8-4 8 4v14M9 21v-6h6v6"/></svg></div>
+      <div class="service-title">Builders &amp; developers</div>
+      <div class="service-desc">New-build finishing, renovations and snagging alongside other trades.</div>
     </div>
   </div>
 
-  <div style="margin-top:2.5rem; text-align:center;">
-    <p style="color:var(--muted); font-size:0.92rem; margin-bottom:1.2rem; max-width:560px; margin-left:auto; margin-right:auto;">When a project needs extra hands, I bring in trusted people I've worked alongside for years — so you still deal with me directly from quote to final layer, and the finish stays exactly the same.</p>
-    <a href="#contact" class="btn-primary">
-      Get a quote for your project
+  <div class="commercial-panel fi">
+    <div class="commercial-panel-copy">
+      <div class="commercial-panel-title">For organisations</div>
+      <ul class="commercial-list">
+        <li>Purchase orders and itemised invoicing</li>
+        <li>Risk assessments and method statements on request</li>
+        <li>Evening and weekend working where needed</li>
+        <li>Single or multi-site, one point of contact throughout</li>
+      </ul>
+    </div>
+    <a href="#contact" class="btn-primary" data-client="org">
+      Request a commercial quote
       <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
   </div>
 </section>
 
-
+<!-- WORK -->
 <section id="work" class="work-section">
   <div class="work-header">
     <div class="section-label fi">Our work</div>
     <h2 class="fi d1">Before. During.<br><em>After.</em></h2>
-    <p class="work-intro fi d2">A loft room in Manchester — stripped back, prepped, and finished to a clean bright white. Every job documented from start to finish.</p>
+    <p class="work-intro fi d2">A loft room in Manchester: stripped back, prepped and finished to a clean bright white. Every project is documented from start to finish.</p>
   </div>
 
   <div class="work-stages fi d2">
     <div class="work-stage">
       <div class="work-stage-img">
-        <img src="/images/work-before.jpg" loading="lazy" alt="Before" width="1200" height="900">
+        <img src="/images/work-before.jpg" loading="lazy" alt="Loft room before decorating" width="1200" height="900">
         <div class="work-stage-label work-stage-label-before">Before</div>
       </div>
       <div class="work-stage-title">The starting point</div>
-      <div class="work-stage-desc">Old paint, bare walls, rough surfaces. Assessed and ready to transform.</div>
+      <div class="work-stage-desc">Old paint, bare walls and rough surfaces, assessed and ready for preparation.</div>
     </div>
     <div class="work-stage">
       <div class="work-stage-img">
-        <img src="/images/work-during.jpg" loading="lazy" alt="During" width="1200" height="900">
+        <img src="/images/work-during.jpg" loading="lazy" alt="Loft room after the first coat" width="1200" height="900">
         <div class="work-stage-label work-stage-label-during">1st Coat</div>
       </div>
       <div class="work-stage-title">First coat down</div>
-      <div class="work-stage-desc">Full room painted white. Once dry, the ceiling is protected and masked — ready for the final layer to be applied cleanly.</div>
+      <div class="work-stage-desc">Full room painted white. Once dry, the ceiling is masked ready for the final coat.</div>
     </div>
     <div class="work-stage">
       <div class="work-stage-img">
-        <img src="/images/work-after.jpg" loading="lazy" alt="The final layer — finished room Manchester" width="1200" height="900">
+        <img src="/images/work-after.jpg" loading="lazy" alt="Finished loft room in Manchester" width="1200" height="900">
         <div class="work-stage-label work-stage-label-after">Final Layer</div>
       </div>
       <div class="work-stage-title">The final layer</div>
-      <div class="work-stage-desc">The final layer applied. All protection removed and disposed. Sharp edges, even finish, no touch-ups needed. Client signed off.</div>
+      <div class="work-stage-desc">Final coat applied, protection removed, sharp edges and an even finish. Signed off by the client.</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section">
+  <div class="how-header">
+    <div class="section-label fi">The process</div>
+    <h2 class="fi d1">How we <em>work</em></h2>
+    <p class="fi d2">A clear process from first message to final handover, whether it's one room or a whole building.</p>
+  </div>
+  <div class="how-steps">
+    <div class="how-step fi">
+      <div class="how-step-number">01</div>
+      <div class="how-step-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+      <h3 class="how-step-title">Get in touch</h3>
+      <p class="how-step-desc">Send the quote form, call or WhatsApp us. Tell us roughly what you need; it doesn't have to be fully planned yet.</p>
+    </div>
+    <div class="how-connector fi d1"></div>
+    <div class="how-step fi d1">
+      <div class="how-step-number">02</div>
+      <div class="how-step-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+      <h3 class="how-step-title">Site visit &amp; written quote</h3>
+      <p class="how-step-desc">We visit, assess the job and send a clear written quote with the full scope, not a guess over the phone.</p>
+    </div>
+    <div class="how-connector fi d2"></div>
+    <div class="how-step fi d2">
+      <div class="how-step-number">03</div>
+      <div class="how-step-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+      <h3 class="how-step-title">Book &amp; plan</h3>
+      <p class="how-step-desc">Pick a start date. We confirm everything in writing and plan the work around your home, tenants or business.</p>
+    </div>
+    <div class="how-connector fi d3"></div>
+    <div class="how-step fi d3">
+      <div class="how-step-number">04</div>
+      <div class="how-step-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+      <h3 class="how-step-title">Finish &amp; handover</h3>
+      <p class="how-step-desc">Clean, careful work, a final walk-round with you and a tidy handover. The final layer, done properly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section">
+  <div class="testi-header">
+    <div class="section-label fi">What clients say</div>
+    <h2 class="fi d1">Real clients,<br>real reviews.</h2>
+    <a class="google-badge fi d2" href="https://maps.google.com/maps?cid=965269658105735370" target="_blank" rel="noopener">
+      <span class="google-badge-score">5.0</span>
+      <span class="google-badge-stars">★★★★★</span>
+      <span class="google-badge-text">on Google</span>
+    </a>
+  </div>
+  <div class="testi-grid testi-grid-4">
+    <div class="testi-card fi">
+      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="testi-text">"Absolutely chuffed with the painting job! The team were proper professional from start to finish, turned up on time, kept everything tidy, and the quality of the work was spot on. They completely transformed my house and the finish looks brilliant."</p>
+      <div class="testi-author">Reem Z.</div>
+      <div class="testi-loc">Google review</div>
+    </div>
+    <div class="testi-card fi d1">
+      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="testi-text">"Great service from start to finish. The team painted my 2 bedroom flat in Blackpool and did a fantastic job. Tidy and the finish looks amazing. Highly recommend."</p>
+      <div class="testi-author">Rizan R.</div>
+      <div class="testi-loc">Blackpool · Google review</div>
+    </div>
+    <div class="testi-card fi d2">
+      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="testi-text">"Thank you for the amazing job painting my room and kitchen. The results were phenomenal and honestly far beyond what I was expecting. Everything was completed to such a high standard."</p>
+      <div class="testi-author">Anas H.</div>
+      <div class="testi-loc">Google review</div>
+    </div>
+    <div class="testi-card fi d3">
+      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="testi-text">"Really happy with the painting work. The whole house looks so clean and fresh now. Very professional, on time, and paid attention to every detail. Highly recommended if you want someone reliable who actually cares about the quality of the work."</p>
+      <div class="testi-author">J.</div>
+      <div class="testi-loc">Google review</div>
     </div>
   </div>
 </section>
@@ -1866,167 +1989,135 @@ footer {
   <div class="pricing-header">
     <div>
       <div class="section-label fi">Guide prices</div>
-      <h2 class="fi d1">Clear starting prices for different home sizes.</h2>
+      <h2 class="fi d1">Clear starting prices for homes.</h2>
     </div>
-    <p class="pricing-intro fi d1">These are fair guide prices for a proper, clean finish in Manchester and Lancashire. Because you deal directly with me, prices stay slightly below bigger company rates without cutting corners. Final pricing depends on wall condition, preparation, access, materials and the finish required.</p>
+    <p class="pricing-intro fi d1">Fair guide prices for a proper, clean finish across Lancashire and Greater Manchester. Final pricing depends on surface condition, preparation, access, materials and the finish required.</p>
   </div>
 
   <div class="pricing-grid">
     <div class="price-card fi">
       <div class="price-kicker">Single room</div>
       <div class="price-title">Room Refresh</div>
-      <div class="price-desc">Ideal for smaller bedrooms, home offices and simple repainting where the walls are already in reasonable condition.</div>
+      <div class="price-desc">Smaller bedrooms, home offices and simple repaints where walls are in reasonable condition.</div>
       <div class="price-value">Starting from <strong>£295</strong></div>
     </div>
-
     <div class="price-card price-card-featured fi d1">
       <div class="price-kicker">Most homes</div>
       <div class="price-title">Full Room Finish</div>
-      <div class="price-desc">For living rooms, larger bedrooms and rooms that need more preparation, careful cutting-in and a complete clean finish.</div>
+      <div class="price-desc">Living rooms, larger bedrooms and rooms that need more preparation and careful cutting-in.</div>
       <div class="price-value">Starting from <strong>£445</strong></div>
     </div>
-
     <div class="price-card fi d2">
       <div class="price-kicker">Hallways</div>
-      <div class="price-title">Stairs & Landing</div>
-      <div class="price-desc">For hallways, stairs and landings where protection, cutting-in, height and access make the work more detailed.</div>
+      <div class="price-title">Stairs &amp; Landing</div>
+      <div class="price-desc">Hallways, stairs and landings where height, access and protection make the work more detailed.</div>
       <div class="price-value">Starting from <strong>£775</strong></div>
     </div>
-
     <div class="price-card fi">
       <div class="price-kicker">Small home</div>
       <div class="price-title">1–2 Bedroom Home</div>
-      <div class="price-desc">A focused repaint for flats, small homes or rental refreshes. Best for selected rooms or a straightforward full-home update.</div>
+      <div class="price-desc">Flats, small homes or rental refreshes, either selected rooms or a straightforward full update.</div>
       <div class="price-value">Starting from <strong>£1,450</strong></div>
     </div>
-
     <div class="price-card fi d1">
       <div class="price-kicker">Family home</div>
       <div class="price-title">3 Bedroom Home</div>
-      <div class="price-desc">A fair starting point for a typical 3 bedroom home, quoted properly after viewing so the real scope is clear from the start.</div>
+      <div class="price-desc">A typical 3 bedroom home, quoted properly after a visit so the real scope is clear from the start.</div>
       <div class="price-value">Starting from <strong>£2,350</strong></div>
     </div>
-
     <div class="price-card fi d2">
-      <div class="price-kicker">Larger project</div>
+      <div class="price-kicker">Larger homes</div>
       <div class="price-title">4+ Bedroom Home</div>
-      <div class="price-desc">For larger homes, multiple rooms, detailed woodwork or staged work across the property. Larger 5+ bedroom homes are quoted after a visit.</div>
+      <div class="price-desc">Larger homes, detailed woodwork or staged work across the property. 5+ bedrooms quoted after a visit.</div>
       <div class="price-value">Starting from <strong>£3,500</strong></div>
     </div>
   </div>
 
-  <p class="price-note fi d2">Paint and materials can be supplied by you or included in the quote. If you do not see exactly what you need here, ask for a quote — I will price it properly after seeing the space. The final price is confirmed before any work starts, so there are no surprises.</p>
+  <div class="price-offer fi">
+    <div>
+      <div class="price-offer-title">Homeowners: 10% off your first job</div>
+      <div class="price-offer-text">New homeowner customers get 10% off their first job, saving up to £100. Just mention it when you ask for a quote.</div>
+    </div>
+    <a href="#contact" class="btn-primary">Claim your discount</a>
+  </div>
+
+  <div class="price-commercial fi">
+    <div>
+      <div class="price-kicker">Commercial &amp; multi-unit</div>
+      <div class="price-commercial-text">Offices, managed buildings, rental portfolios and insurance work are priced per project after a site survey, with an itemised quote.</div>
+    </div>
+    <a href="#contact" class="btn-outline" data-client="org">Request a site survey</a>
+  </div>
+
+  <p class="price-note fi d2">Paint and materials can be supplied by you or included in the quote. The final price is confirmed in writing before any work starts, so there are no surprises.</p>
 </section>
 
-<!-- TESTIMONIALS -->
-<section class="testi-section">
-  <div class="testi-header">
-    <div class="section-label fi">What people say</div>
-    <h2 class="fi d1">Real customers,<br>real reviews.</h2>
-  </div>
-  <div class="testi-grid">
-    <div class="testi-card fi">
-      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
-      <p class="testi-text">"Great company, the guys did a fantastic job painting and wallpapering my house. Moved a lot of stuff around so they could do the work and then put it all back and cleaned up when they were done. Really happy with the work."</p>
-      <div class="testi-author">Sarah Mitchell</div>
-      <div class="testi-loc">Salford · November 2024</div>
+<!-- ABOUT / FOUNDER -->
+<section id="about" class="founder-section">
+  <div class="founder-grid">
+    <div class="founder-copy fi">
+      <div class="section-label">About us</div>
+      <h2>A decorating company with a <em>name behind it.</em></h2>
+      <p>The Final Layer is a painting and decorating company based in Preston, working across Lancashire, Greater Manchester and the North West, and now in Cardiff and the surrounding areas. We take on everything from single rooms to whole properties, commercial units and managed buildings.</p>
+      <p>Every project is overseen by our founder from first visit to final handover. For larger jobs we bring in a trusted team we've worked alongside for years, so the standard stays the same however big the job.</p>
+      <div class="founder-points">
+        <div class="founder-point"><strong>Quality checked</strong><span>Every job inspected before handover</span></div>
+        <div class="founder-point"><strong>Straight answers</strong><span>Clear quotes, honest timelines</span></div>
+        <div class="founder-point"><strong>Our reputation</strong><span>On every finish we sign off</span></div>
+      </div>
     </div>
-    <div class="testi-card fi d1">
-      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
-      <p class="testi-text">"Did an excellent job painting our MDF panels, cabinet and bench — leaving a smooth and flawless finish. Very professional, tidy, and the results speak for themselves. Would absolutely recommend."</p>
-      <div class="testi-author">Daniel Roberts</div>
-      <div class="testi-loc">Blackpool · July 2025</div>
-    </div>
-    <div class="testi-card fi d2">
-      <div class="stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
-      <p class="testi-text">"I've used bigger painting companies before and you always feel like just another booking. This was completely different — you deal with one person who actually cares. Fair price, no messing around, brilliant result."</p>
-      <div class="testi-author">Amelia Carter</div>
-      <div class="testi-loc">Manchester · February 2026</div>
-    </div>
+    <aside class="founder-card fi d1">
+      <div class="founder-photo">
+        <img src="/images/work-interior.jpg" alt="Ibrahim Alzoubi, founder of The Final Layer" loading="lazy" width="1086" height="1448">
+      </div>
+      <div class="founder-name">Ibrahim Alzoubi</div>
+      <div class="founder-role">Founder · The Final Layer</div>
+      <div class="founder-area">Preston · North West · Cardiff</div>
+    </aside>
   </div>
 </section>
-
 
 <!-- FAQ -->
 <section class="faq-section">
   <div class="faq-header">
     <div class="section-label fi">Good to know</div>
-    <h2 class="fi d1">A few simple answers.</h2>
+    <h2 class="fi d1">Common questions.</h2>
   </div>
   <div class="faq-grid">
     <div class="faq-item fi">
       <div class="faq-question">How do you quote?</div>
-      <div class="faq-answer">For most jobs, I look at the space first. That keeps the quote clear, realistic and based on the actual work needed.</div>
+      <div class="faq-answer">For most jobs we visit first, so the quote is clear, realistic and based on the actual work needed. Small jobs can often be priced from photos.</div>
     </div>
     <div class="faq-item fi d1">
-      <div class="faq-question">Do you protect furniture and floors?</div>
-      <div class="faq-answer">Yes. Proper preparation and protection are part of the job, not an extra. The space is kept tidy and handed back clean.</div>
+      <div class="faq-question">Do you work with businesses and property managers?</div>
+      <div class="faq-answer">Yes. We work with landlords, letting agents, property managers and commercial clients, with purchase orders and itemised invoicing.</div>
     </div>
     <div class="faq-item fi">
-      <div class="faq-question">Can you help with colours?</div>
-      <div class="faq-answer">Yes. I can advise on finishes, colours and combinations based on the room, light and the look you want.</div>
+      <div class="faq-question">Can you work around occupants or opening hours?</div>
+      <div class="faq-answer">Yes. Work can be phased, and evenings or weekends can be arranged so tenants, staff and customers are disrupted as little as possible.</div>
     </div>
     <div class="faq-item fi d1">
-      <div class="faq-question">Can you handle larger projects?</div>
-      <div class="faq-answer">Yes. For bigger jobs, I bring in trusted people I have worked with before, while you still deal with me directly.</div>
+      <div class="faq-question">Are you insured?</div>
+      <div class="faq-answer">Yes. We hold £1 million public liability insurance, and a copy of the certificate is available on request.</div>
+    </div>
+    <div class="faq-item fi">
+      <div class="faq-question">Do you protect furniture and floors?</div>
+      <div class="faq-answer">Yes. Preparation and protection are part of the job, not an extra. Every space is kept tidy and handed back clean.</div>
+    </div>
+    <div class="faq-item fi d1">
+      <div class="faq-question">Can you help with colours and finishes?</div>
+      <div class="faq-answer">Yes. We can advise on colours, finishes and products based on the room, the light and how the space is used.</div>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="how-section">
-  <div class="how-header">
-    <div class="section-label fi">The process</div>
-    <h2 class="fi d1">How it <em>works</em></h2>
-    <p class="fi d2">From first message to finished room — here's what to expect when you work with Ibrahim.</p>
-  </div>
-  <div class="how-steps">
-    <div class="how-step fi">
-      <div class="how-step-number">01</div>
-      <div class="how-step-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-      </div>
-      <h3 class="how-step-title">Get in touch</h3>
-      <p class="how-step-desc">Drop a message via the form, WhatsApp, or give Ibrahim a call. Tell him roughly what you need — no need to have everything figured out yet.</p>
-    </div>
-    <div class="how-connector fi d1"></div>
-    <div class="how-step fi d1">
-      <div class="how-step-number">02</div>
-      <div class="how-step-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-      </div>
-      <h3 class="how-step-title">Free site visit & quote</h3>
-      <p class="how-step-desc">Ibrahim visits your property, assesses the job, and gives you a clear written quote. No call centres, no estimates over the phone — he sees it himself.</p>
-    </div>
-    <div class="how-connector fi d2"></div>
-    <div class="how-step fi d2">
-      <div class="how-step-number">03</div>
-      <div class="how-step-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      </div>
-      <h3 class="how-step-title">Book a date</h3>
-      <p class="how-step-desc">Happy with the quote? Pick a start date that works for you. Ibrahim will confirm everything in writing so there are no surprises.</p>
-    </div>
-    <div class="how-connector fi d3"></div>
-    <div class="how-step fi d3">
-      <div class="how-step-number">04</div>
-      <div class="how-step-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-      </div>
-      <h3 class="how-step-title">Sit back & enjoy the result</h3>
-      <p class="how-step-desc">Ibrahim arrives on time, works cleanly, and leaves your home better than he found it. The final layer — done properly.</p>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
+<!-- CONTACT -->
 <section id="contact" class="cta-section">
   <div class="section-label fi" style="justify-content:center;">Get in touch</div>
   <h2 class="fi d1">Ready for your<br><em>final layer?</em></h2>
-  <p class="fi d2">Free quote, no obligation. You speak directly with Ibrahim — not a sales team.</p>
+  <p class="fi d2">Free quote, no obligation. Tell us about the job and we'll get back to you, usually within one working day.</p>
 
   <div class="contact-grid fi d3">
-    <!-- Form -->
     <div class="contact-form-wrap">
       <form class="contact-form" id="contactForm">
         <div class="form-progress">
@@ -2037,54 +2128,68 @@ footer {
           <div class="form-progress-step" data-progress="3"><span>3</span> The job</div>
         </div>
 
-        <!-- STEP 1: project type -->
+        <!-- STEP 1 -->
         <div class="form-step active" data-step="1">
           <div class="form-group">
-            <label>What kind of project is this?</label>
+            <label>Who is the work for?</label>
             <div class="form-option-grid">
               <label class="form-option-card">
-                <input type="radio" name="cf-type" value="Residential / home" required>
-                <span class="form-option-title">Residential</span>
-                <span class="form-option-desc">A room, a house, or general home decorating</span>
+                <input type="radio" name="cf-client" value="Individual / homeowner" required>
+                <span class="form-option-title">Myself / my home</span>
+                <span class="form-option-desc">I'm a homeowner or private individual</span>
               </label>
               <label class="form-option-card">
-                <input type="radio" name="cf-type" value="Business / commercial">
-                <span class="form-option-title">Business / commercial</span>
-                <span class="form-option-desc">An office, shop or other commercial unit</span>
-              </label>
-              <label class="form-option-card">
-                <input type="radio" name="cf-type" value="Landlord / rental property">
-                <span class="form-option-title">Landlord / rental</span>
-                <span class="form-option-desc">A rental property, HMO, or between-tenancy turnaround</span>
-              </label>
-              <label class="form-option-card">
-                <input type="radio" name="cf-type" value="Larger / multi-property project">
-                <span class="form-option-title">Larger project</span>
-                <span class="form-option-desc">Whole property, new build, or multiple units</span>
+                <input type="radio" name="cf-client" value="Company / organisation">
+                <span class="form-option-title">A company or organisation</span>
+                <span class="form-option-desc">Business, landlord, agent, managing agent or insurer</span>
               </label>
             </div>
           </div>
+          <div class="form-group">
+            <label>What kind of project is it?</label>
+            <div class="form-chip-grid">
+              <label class="form-chip"><input type="radio" name="cf-type" value="Residential / home" required><span>Home</span></label>
+              <label class="form-chip"><input type="radio" name="cf-type" value="Office / retail / commercial"><span>Office / retail</span></label>
+              <label class="form-chip"><input type="radio" name="cf-type" value="Rental / HMO"><span>Rental / HMO</span></label>
+              <label class="form-chip"><input type="radio" name="cf-type" value="Communal areas / managed building"><span>Managed building</span></label>
+              <label class="form-chip"><input type="radio" name="cf-type" value="Insurance repair"><span>Insurance repair</span></label>
+              <label class="form-chip"><input type="radio" name="cf-type" value="New build / renovation"><span>New build</span></label>
+            </div>
+          </div>
+          <div class="form-offer-note" id="offerNote">New homeowner customer? You'll get 10% off your first job, saving up to £100.</div>
           <button type="button" class="form-submit form-step-next">
             Continue
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
         </div>
 
-        <!-- STEP 2: your details -->
+        <!-- STEP 2 -->
         <div class="form-step" data-step="2">
           <div class="form-row">
             <div class="form-group">
               <label for="cf-name">Your name</label>
-              <input type="text" id="cf-name" placeholder="John Smith" required>
+              <input type="text" id="cf-name" placeholder="John Smith" autocomplete="name" required>
             </div>
             <div class="form-group">
               <label for="cf-phone">Phone number</label>
-              <input type="tel" id="cf-phone" placeholder="+44 7700 000000">
+              <input type="tel" id="cf-phone" placeholder="07700 000000" autocomplete="tel">
             </div>
           </div>
           <div class="form-group">
             <label for="cf-email">Email address</label>
-            <input type="email" id="cf-email" placeholder="you@example.com" required>
+            <input type="email" id="cf-email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="org-fields" id="orgFields" hidden>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-company">Company / organisation</label>
+                <input type="text" id="cf-company" placeholder="Company name" autocomplete="organization">
+              </div>
+              <div class="form-group">
+                <label for="cf-role">Your role</label>
+                <input type="text" id="cf-role" placeholder="e.g. Property manager">
+              </div>
+            </div>
           </div>
           <div class="form-step-actions">
             <button type="button" class="form-step-back">Back</button>
@@ -2095,280 +2200,201 @@ footer {
           </div>
         </div>
 
-        <!-- STEP 3: the job -->
+        <!-- STEP 3 -->
         <div class="form-step" data-step="3">
           <div class="form-group">
-            <label for="cf-address">Property address</label>
-            <input type="text" id="cf-address" placeholder="e.g. 12 Church Street, Salford, M3 6BG">
+            <label for="cf-address">Property address or postcode</label>
+            <input type="text" id="cf-address" placeholder="e.g. PR1 2HE">
           </div>
-          <div class="form-group">
+          <div class="org-fields" id="orgFields2" hidden>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-units">Number of units / sites</label>
+                <select id="cf-units">
+                  <option value="" selected>Select</option>
+                  <option value="1">1</option>
+                  <option value="2–5">2–5</option>
+                  <option value="6–20">6–20</option>
+                  <option value="20+">20+</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="cf-timescale">Timescale</label>
+                <select id="cf-timescale">
+                  <option value="" selected>Select</option>
+                  <option value="Urgent (within 2 weeks)">Urgent (within 2 weeks)</option>
+                  <option value="Within a month">Within a month</option>
+                  <option value="1–3 months">1–3 months</option>
+                  <option value="Planning / budgeting">Planning / budgeting</option>
+                </select>
+              </div>
+            </div>
+            <label class="form-check"><input type="checkbox" id="cf-po"> We'll need to raise a purchase order</label>
+          </div>
+          <div class="form-group" id="budgetGroup">
             <label for="cf-budget">Approximate budget</label>
             <select id="cf-budget">
-              <option value="" disabled selected>Select a range</option>
+              <option value="" selected>Select a range</option>
               <option value="Under £500">Under £500</option>
               <option value="£500 – £1,000">£500 – £1,000</option>
               <option value="£1,000 – £2,500">£1,000 – £2,500</option>
               <option value="£2,500 – £5,000">£2,500 – £5,000</option>
-              <option value="£5,000+">£5,000+</option>
+              <option value="£5,000 – £15,000">£5,000 – £15,000</option>
+              <option value="£15,000+">£15,000+</option>
               <option value="Not sure yet">Not sure yet</option>
             </select>
           </div>
           <div class="form-group">
             <label for="cf-job">What do you need doing?</label>
-            <textarea id="cf-job" rows="4" placeholder="e.g. Full repaint of a 3-bed house in Salford — walls, ceilings and woodwork." required></textarea>
+            <textarea id="cf-job" rows="4" placeholder="e.g. Repaint of communal stairwells across two blocks, walls, ceilings and handrails." required></textarea>
           </div>
           <div class="form-step-actions">
             <button type="button" class="form-step-back">Back</button>
             <button type="submit" class="form-submit">
-              Send message
+              Send enquiry
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
           </div>
         </div>
 
-        <div class="form-whatsapp-divider">
-          <span>or</span>
-        </div>
-        <a href="https://wa.me/447386404885?text=Hi%20Ibrahim%2C%20I%27d%20like%20a%20quote%20for%20some%20decorating%20work." target="_blank" class="form-whatsapp">
+        <div class="form-whatsapp-divider"><span>or</span></div>
+        <a href="https://wa.me/447307265665?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20some%20decorating%20work." target="_blank" rel="noopener" class="form-whatsapp">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
           Message on WhatsApp
         </a>
         <div class="form-success" id="formSuccess">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Message sent — Ibrahim will be in touch shortly.
+          Enquiry sent. We'll be in touch shortly.
         </div>
       </form>
     </div>
 
-    <!-- Direct contact info -->
     <div class="contact-aside">
       <div class="contact-aside-item">
-        <div class="contact-aside-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.06 12a19.8 19.8 0 0 1-3-8.59 2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.09 8.09a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.9.35 1.85.58 2.81.71A2 2 0 0 1 22 14.92Z"/></svg>
-        </div>
+        <div class="contact-aside-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.06 12a19.8 19.8 0 0 1-3-8.59 2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.09 8.09a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.9.35 1.85.58 2.81.71A2 2 0 0 1 22 14.92Z"/></svg></div>
         <div>
           <div class="contact-aside-label">Call or text</div>
-          <a href="tel:+447386404885" class="contact-aside-value">+44 7386 404885</a>
+          <a href="tel:+447307265665" class="contact-aside-value">07307 265665</a>
         </div>
       </div>
       <div class="contact-aside-item">
-        <div class="contact-aside-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        </div>
+        <div class="contact-aside-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
         <div>
           <div class="contact-aside-label">Email</div>
           <a href="mailto:info@thefinallayer.uk" class="contact-aside-value">info@thefinallayer.uk</a>
         </div>
       </div>
       <div class="contact-aside-item">
-        <div class="contact-aside-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        </div>
+        <div class="contact-aside-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
         <div>
-          <div class="contact-aside-label">Area covered</div>
-          <div class="contact-aside-value">Manchester, Leeds, Preston, Blackpool, Burnley, Blackburn, Lancaster, Chorley, Accrington, Morecambe & across Lancashire and West Yorkshire</div>
+          <div class="contact-aside-label">Areas covered</div>
+          <div class="contact-aside-value">Preston, Lancashire, Greater Manchester, the wider North West, and Cardiff and surrounding areas</div>
         </div>
       </div>
       <div class="contact-aside-item">
-        <div class="contact-aside-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-        </div>
-        <div>
-          <div class="contact-aside-label">WhatsApp</div>
-          <a href="https://wa.me/447386404885?text=Hi%20Ibrahim%2C%20I%27d%20like%20a%20quote%20for%20some%20decorating%20work." target="_blank" class="contact-aside-value">Message on WhatsApp</a>
-        </div>
-      </div>
-      <div class="contact-aside-item">
-        <div class="contact-aside-icon" style="background:rgba(107,70,245,0.08); color:#6B46F5;">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-        </div>
+        <div class="contact-aside-icon" style="background:rgba(107,70,245,0.08); color:#6B46F5;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></div>
         <div>
           <div class="contact-aside-label">Instagram</div>
           <a href="https://www.instagram.com/thefinallayer.uk?igsh=MWx1NmhwdDFrY3JpMg==" target="_blank" rel="noopener" class="contact-aside-value">@thefinallayer.uk</a>
         </div>
       </div>
-
     </div>
   </div>
 </section>
-
-
 
 <!-- SEO CONTENT BLOCK -->
-<section style="background:#F4F3F0; padding:5rem 5%; border-top:1px solid rgba(0,0,0,0.07);">
-  <div style="max-width:960px; margin:0 auto;">
+<section class="seo-block">
+  <div class="seo-inner">
+    <div class="seo-label">About The Final Layer</div>
 
-    <!-- Section label -->
-    <div style="display:inline-flex; align-items:center; gap:0.6rem; font-size:0.71rem; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:#6B46F5; margin-bottom:1.5rem;">
-      <span style="display:block; width:16px; height:1px; background:#6B46F5;"></span>
-      About The Final Layer
+    <div class="seo-card seo-card-lg">
+      <h2 class="seo-h2-lg">Painter and Decorator in <em>Manchester</em> &amp; Lancashire</h2>
+      <p>Looking for a <strong>painter and decorator in Manchester</strong> or Lancashire? The Final Layer provides professional painting and decorating across <strong>Greater Manchester</strong> and <strong>Lancashire</strong>, including <strong>Preston</strong>, <strong>Blackpool</strong>, <strong>Burnley</strong>, <strong>Blackburn</strong>, <strong>Lancaster</strong>, <strong>Chorley</strong> and <strong>Accrington</strong>. From a <strong>full house repaint</strong> or a single room to <strong>commercial decorating</strong> and managed buildings, every project is overseen from first visit to final handover.</p>
     </div>
 
-    <!-- Block 1: Main intro — full-width feature card -->
-    <div style="background:#fff; border:1px solid rgba(0,0,0,0.08); border-radius:16px; padding:2.5rem; margin-bottom:1.5rem; position:relative; overflow:hidden;">
-      <div style="position:absolute; top:0; right:0; width:200px; height:200px; background:radial-gradient(circle, rgba(107,70,245,0.05) 0%, transparent 70%); pointer-events:none;"></div>
-      <h2 style="font-family:'DM Serif Display',serif; font-size:clamp(1.7rem,2.8vw,2.2rem); font-weight:400; color:#17171A; margin-bottom:1rem; line-height:1.2;">
-        Painter and Decorator in <em style="font-style:italic; color:#6B46F5;">Manchester</em>
-      </h2>
-      <p style="color:#6A6A69; font-size:0.95rem; line-height:1.85; max-width:780px;">
-        Looking for a <strong style="color:#17171A;">painter and decorator in Manchester</strong>? The Final Layer provides professional painting and decorating services across <strong style="color:#17171A;">Greater Manchester</strong> and <strong style="color:#17171A;">Lancashire</strong>, including <strong style="color:#17171A;">Preston</strong>, <strong style="color:#17171A;">Blackpool</strong>, <strong style="color:#17171A;">Burnley</strong>, <strong style="color:#17171A;">Blackburn</strong>, <strong style="color:#17171A;">Lancaster</strong>, <strong style="color:#17171A;">Chorley</strong> and <strong style="color:#17171A;">Accrington</strong>. Whether you need a <strong style="color:#17171A;">full house repaint</strong>, a single room freshened up, or a complete <strong style="color:#17171A;">interior and exterior decoration</strong>, Ibrahim handles every job personally from start to finish — no subcontractors, no surprises.
-      </p>
-    </div>
-
-    <!-- Blocks 2 + 4: Two-column cards -->
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-bottom:1.5rem;">
-
-      <div style="background:#fff; border:1px solid rgba(0,0,0,0.08); border-radius:14px; padding:2rem;">
-        <div style="width:36px; height:36px; border-radius:8px; background:rgba(107,70,245,0.07); display:flex; align-items:center; justify-content:center; margin-bottom:1.1rem;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B46F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-        </div>
-        <h2 style="font-family:'DM Serif Display',serif; font-size:1.2rem; font-weight:400; color:#17171A; margin-bottom:0.75rem; line-height:1.25;">Interior & Exterior Painting Services</h2>
-        <p style="color:#6A6A69; font-size:0.875rem; line-height:1.8;">
-          Our <strong style="color:#17171A;">interior painting</strong> covers walls, ceilings, woodwork, skirting boards, door frames and window sills — all prepped, filled and finished to a high standard. For <strong style="color:#17171A;">exterior painting in Manchester</strong>, we use durable, weather-resistant finishes on render, brick, timber and fascias. We also specialise in <strong style="color:#17171A;">wallpaper hanging</strong> including feature walls, patterned papers and delicate finishes.
-        </p>
+    <div class="seo-2col">
+      <div class="seo-card">
+        <h2>Interior &amp; Exterior Painting Services</h2>
+        <p>Our <strong>interior painting</strong> covers walls, ceilings, woodwork, skirting boards, door frames and window sills, all prepped, filled and finished to a high standard. For <strong>exterior painting</strong> we use durable, weather-resistant finishes on render, brick, timber and fascias. We also offer <strong>wallpaper hanging</strong>, including feature walls and patterned papers.</p>
       </div>
-
-      <div style="background:#fff; border:1px solid rgba(0,0,0,0.08); border-radius:14px; padding:2rem;">
-        <div style="width:36px; height:36px; border-radius:8px; background:rgba(107,70,245,0.07); display:flex; align-items:center; justify-content:center; margin-bottom:1.1rem;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B46F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
-        </div>
-        <h2 style="font-family:'DM Serif Display',serif; font-size:1.2rem; font-weight:400; color:#17171A; margin-bottom:0.75rem; line-height:1.25;">Commercial Painting — Landlords & Offices</h2>
-        <p style="color:#6A6A69; font-size:0.875rem; line-height:1.8;">
-          The Final Layer provides <strong style="color:#17171A;">commercial painting in Manchester</strong> for offices, shops and public spaces. We work with <strong style="color:#17171A;">landlords in Manchester</strong> to refresh rental properties quickly between tenancies. <strong style="color:#17171A;">New build decoration</strong> is also available — finishing new builds to a show-home standard, with minimal disruption and always on time.
-        </p>
+      <div class="seo-card">
+        <h2>Commercial Painting: Landlords, Offices &amp; Managed Buildings</h2>
+        <p>The Final Layer provides <strong>commercial painting</strong> for offices, shops and public spaces, <strong>communal area decorating</strong> for managed buildings, and fast <strong>between-tenancy refreshes</strong> for landlords and letting agents. We also carry out <strong>insurance repair decorating</strong> and <strong>new build finishing</strong>.</p>
       </div>
     </div>
 
-    <!-- Block 3: Area coverage — styled pill list -->
-    <div style="background:#fff; border:1px solid rgba(0,0,0,0.08); border-radius:14px; padding:2rem; margin-bottom:1.5rem;">
-      <h2 style="font-family:'DM Serif Display',serif; font-size:1.25rem; font-weight:400; color:#17171A; margin-bottom:0.5rem;">Painter & Decorator Near Me — Greater Manchester & Lancashire</h2>
-      <p style="color:#6A6A69; font-size:0.875rem; line-height:1.75; margin-bottom:1.25rem;">If you've searched <em>"painter decorator near me"</em> in the North West, The Final Layer covers your area. We serve homeowners, landlords and businesses across the entire region:</p>
-      <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-        <span style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500;">Manchester</span>
-        <a href="/painter-decorator-salford" style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500; text-decoration:none;">Salford</a>
-        <a href="/painter-decorator-bolton" style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500; text-decoration:none;">Bolton</a>
-        <a href="/painter-decorator-bury" style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500; text-decoration:none;">Bury</a>
-        <span style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500;">Wigan</span>
-        <span style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500;">Rochdale</span>
-        <span style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500;">Oldham</span>
-        <span style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500;">Stockport</span>
-        <span style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500;">Trafford</span>
-        <span style="background:#F4F3F0; border:1px solid rgba(0,0,0,0.08); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#17171A; font-weight:500;">Tameside</span>
-        <a href="/painter-decorator-preston" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Preston</a>
-        <a href="/painter-decorator-blackpool" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Blackpool</a>
-        <a href="/painter-decorator-burnley" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Burnley</a>
-        <a href="/painter-decorator-blackburn" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Blackburn</a>
-        <a href="/painter-decorator-lancaster" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Lancaster</a>
-        <a href="/painter-decorator-chorley" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Chorley</a>
-        <a href="/painter-decorator-accrington" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Accrington</a>
-        <a href="/painter-decorator-morecambe" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Morecambe</a>
-        <a href="/painter-decorator-nelson" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Nelson</a>
-        <a href="/painter-decorator-clitheroe" style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500; text-decoration:none;">Clitheroe</a>
-        <span style="background:rgba(107,70,245,0.07); border:1px solid rgba(107,70,245,0.18); border-radius:20px; padding:0.3rem 0.85rem; font-size:0.8rem; color:#6B46F5; font-weight:500;">Lytham St Annes</span>
+    <div class="seo-card">
+      <h2>Painter &amp; Decorator Near Me: Greater Manchester &amp; Lancashire</h2>
+      <p>If you've searched <em>"painter decorator near me"</em> in the North West, we cover your area, and we now cover Cardiff too. We serve homeowners, landlords and businesses across:</p>
+      <div class="seo-pills">
+        <span>Manchester</span>
+        <a href="/painter-decorator-salford">Salford</a>
+        <a href="/painter-decorator-bolton">Bolton</a>
+        <a href="/painter-decorator-bury">Bury</a>
+        <span>Wigan</span><span>Rochdale</span><span>Oldham</span><span>Stockport</span><span>Trafford</span><span>Tameside</span>
+        <a class="hl" href="/painter-decorator-preston">Preston</a>
+        <a class="hl" href="/painter-decorator-blackpool">Blackpool</a>
+        <a class="hl" href="/painter-decorator-burnley">Burnley</a>
+        <a class="hl" href="/painter-decorator-blackburn">Blackburn</a>
+        <a class="hl" href="/painter-decorator-lancaster">Lancaster</a>
+        <a class="hl" href="/painter-decorator-chorley">Chorley</a>
+        <a class="hl" href="/painter-decorator-accrington">Accrington</a>
+        <a class="hl" href="/painter-decorator-morecambe">Morecambe</a>
+        <a class="hl" href="/painter-decorator-nelson">Nelson</a>
+        <a class="hl" href="/painter-decorator-clitheroe">Clitheroe</a>
+        <span class="hl">Lytham St Annes</span>
+        <span class="hl">Cardiff</span><span>Penarth</span><span>Barry</span><span>Newport</span><span>Caerphilly</span>
       </div>
     </div>
 
-    <!-- Block 5 + 6: Why choose + cost — side by side -->
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-bottom:1.5rem;">
-
-      <div style="background:#fff; border:1px solid rgba(0,0,0,0.08); border-radius:14px; padding:2rem;">
-        <div style="width:36px; height:36px; border-radius:8px; background:rgba(107,70,245,0.07); display:flex; align-items:center; justify-content:center; margin-bottom:1.1rem;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B46F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-        </div>
-        <h2 style="font-family:'DM Serif Display',serif; font-size:1.2rem; font-weight:400; color:#17171A; margin-bottom:0.75rem; line-height:1.25;">Why Choose The Final Layer?</h2>
-        <p style="color:#6A6A69; font-size:0.875rem; line-height:1.8;">
-          The Final Layer is run by <strong style="color:#17171A;">Ibrahim</strong> — you speak to him directly, get your quote from him, and he's on-site for every job. This means consistent quality, clear communication and no hidden costs. Fully insured, 5-star reviews, and committed to leaving every property cleaner than we found it. Whether you need an affordable quote or a premium finish, we tailor our service to your budget.
-        </p>
+    <div class="seo-2col">
+      <div class="seo-card">
+        <h2>Why Choose The Final Layer?</h2>
+        <p>One point of contact from quote to handover, consistent quality, clear communication and no hidden costs. £1 million public liability insurance, 5-star reviews, and committed to leaving every property cleaner than we found it, whether it's a single room or a whole building.</p>
       </div>
-
-      <div style="background:#fff; border:1px solid rgba(0,0,0,0.08); border-radius:14px; padding:2rem;">
-        <div style="width:36px; height:36px; border-radius:8px; background:rgba(107,70,245,0.07); display:flex; align-items:center; justify-content:center; margin-bottom:1.1rem;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B46F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-        </div>
-        <h2 style="font-family:'DM Serif Display',serif; font-size:1.2rem; font-weight:400; color:#17171A; margin-bottom:0.75rem; line-height:1.25;">How Much Does a Painter & Decorator Cost in Manchester?</h2>
-        <p style="color:#6A6A69; font-size:0.875rem; line-height:1.8;">
-          Costs vary by job size and finish. A single bedroom starts from <strong style="color:#17171A;">£200–£350</strong> labour. A full 3-bedroom house repaint typically ranges <strong style="color:#17171A;">£1,200–£2,500</strong> depending on condition. The Final Layer offers <strong style="color:#17171A;">free, no-obligation quotes</strong> — call or message Ibrahim for an accurate price on your job.
-        </p>
+      <div class="seo-card">
+        <h2>How Much Does a Painter &amp; Decorator Cost?</h2>
+        <p>Costs vary by job size and condition. A single room starts from <strong>£295</strong>, and a typical 3-bedroom home repaint starts from <strong>£2,350</strong>. Commercial and multi-unit work is priced per project. We offer <strong>free, no-obligation quotes</strong>, so call or message us for an accurate price.</p>
       </div>
     </div>
 
-    <!-- CTA -->
-    <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:0.5rem;">
-      <a href="#contact" style="display:inline-flex; align-items:center; gap:0.5rem; background:#6B46F5; color:#fff; text-decoration:none; padding:0.875rem 2rem; border-radius:7px; font-size:0.9rem; font-weight:500;">Get a free quote today</a>
-      <a href="tel:+447386404885" style="display:inline-flex; align-items:center; gap:0.5rem; border:1px solid rgba(0,0,0,0.12); color:#17171A; text-decoration:none; padding:0.875rem 2rem; border-radius:7px; font-size:0.9rem;">Call 07386 404 885</a>
+    <div class="seo-ctas">
+      <a href="#contact" class="btn-primary">Get a free quote today</a>
+      <a href="tel:+447307265665" class="btn-outline">Call 07307 265665</a>
     </div>
-
   </div>
 </section>
-<!-- END SEO CONTENT BLOCK -->
 
 <!-- SEO Lancashire Cities Block -->
-<section style="background:#F4F3F0; border-top:1px solid rgba(0,0,0,0.07); padding:4rem 5%;">
-  <div style="max-width:960px; margin:0 auto;">
-
-    <div style="display:inline-flex; align-items:center; gap:0.6rem; font-size:0.71rem; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:#6B46F5; margin-bottom:1.5rem;">
-      <span style="display:block; width:16px; height:1px; background:#6B46F5;"></span>
-      Coverage Area
+<section class="seo-block seo-block-cities">
+  <div class="seo-inner">
+    <div class="seo-label">Coverage area</div>
+    <h2 class="seo-h2-lg">Painter &amp; Decorator across <em>Lancashire</em>: Preston, Blackpool, Burnley, Blackburn &amp; More</h2>
+    <p class="seo-lead">The Final Layer covers every major town and city across Lancashire and Greater Manchester, bringing the same quality and service to every job, whether you're a homeowner, landlord or business.</p>
+    <div class="seo-towns">
+      <a href="/painter-decorator-preston"><strong>Painter &amp; Decorator Preston</strong><span>Preston city centre, Fulwood, Ribbleton, Penwortham and Leyland.</span></a>
+      <a href="/painter-decorator-blackpool"><strong>Painter &amp; Decorator Blackpool</strong><span>Blackpool, Lytham St Annes, Fleetwood and the Fylde Coast.</span></a>
+      <a href="/painter-decorator-burnley"><strong>Painter &amp; Decorator Burnley</strong><span>Burnley, Nelson, Colne, Padiham and the Pendle area.</span></a>
+      <a href="/painter-decorator-blackburn"><strong>Painter &amp; Decorator Blackburn</strong><span>Blackburn, Darwen, Accrington, Oswaldtwistle and Hyndburn.</span></a>
+      <a href="/painter-decorator-lancaster"><strong>Painter &amp; Decorator Lancaster</strong><span>Lancaster, Morecambe, Carnforth and the Bay area.</span></a>
+      <a href="/painter-decorator-chorley"><strong>Painter &amp; Decorator Chorley</strong><span>Chorley, Leyland, Bamber Bridge and South Ribble.</span></a>
+      <a href="/painter-decorator-clitheroe"><strong>Painter &amp; Decorator Clitheroe</strong><span>Clitheroe, Ribble Valley, Longridge and surrounding villages.</span></a>
+      <div><strong>Painter &amp; Decorator Skelmersdale</strong><span>Skelmersdale, Ormskirk and West Lancashire.</span></div>
+      <div><strong>Painter &amp; Decorator Cardiff</strong><span>Cardiff, Penarth, Barry, Newport, Caerphilly and the surrounding area.</span></div>
     </div>
-
-    <h2 style="font-family:'DM Serif Display',serif; font-size:clamp(1.6rem,2.5vw,2.2rem); font-weight:400; color:#17171A; margin-bottom:0.75rem; line-height:1.2;">
-      Painter & Decorator across <em style="font-style:italic; color:#6B46F5;">Lancashire</em> — Preston, Blackpool, Burnley, Blackburn & More
-    </h2>
-    <p style="color:#6A6A69; font-size:0.9rem; line-height:1.85; margin-bottom:2rem; max-width:720px;">
-      The Final Layer covers every major town and city across Lancashire and Greater Manchester, bringing the same quality, care and direct service to every job. Whether you're a homeowner, landlord or business — Ibrahim is available to quote and complete work across the entire region.
-    </p>
-
-    <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:1rem; margin-bottom:2rem;">
-      <a href="/painter-decorator-preston" style="background:#fff; border:1px solid rgba(107,70,245,0.12); border-radius:10px; padding:1.25rem 1.5rem; border-left:3px solid #6B46F5; text-decoration:none; display:block;">
-        <div style="font-weight:500; color:#17171A; margin-bottom:0.3rem; font-size:0.9rem;">Painter & Decorator Preston</div>
-        <div style="color:#6A6A69; font-size:0.82rem; line-height:1.6;">Covering Preston city centre, Fulwood, Ribbleton, Penwortham and Leyland.</div>
-      </a>
-      <a href="/painter-decorator-blackpool" style="background:#fff; border:1px solid rgba(107,70,245,0.12); border-radius:10px; padding:1.25rem 1.5rem; border-left:3px solid #6B46F5; text-decoration:none; display:block;">
-        <div style="font-weight:500; color:#17171A; margin-bottom:0.3rem; font-size:0.9rem;">Painter & Decorator Blackpool</div>
-        <div style="color:#6A6A69; font-size:0.82rem; line-height:1.6;">Serving Blackpool, Lytham St Annes, Fleetwood and the Fylde Coast.</div>
-      </a>
-      <a href="/painter-decorator-burnley" style="background:#fff; border:1px solid rgba(107,70,245,0.12); border-radius:10px; padding:1.25rem 1.5rem; border-left:3px solid #6B46F5; text-decoration:none; display:block;">
-        <div style="font-weight:500; color:#17171A; margin-bottom:0.3rem; font-size:0.9rem;">Painter & Decorator Burnley</div>
-        <div style="color:#6A6A69; font-size:0.82rem; line-height:1.6;">Covering Burnley, Nelson, Colne, Padiham and the Pendle area.</div>
-      </a>
-      <a href="/painter-decorator-blackburn" style="background:#fff; border:1px solid rgba(107,70,245,0.12); border-radius:10px; padding:1.25rem 1.5rem; border-left:3px solid #6B46F5; text-decoration:none; display:block;">
-        <div style="font-weight:500; color:#17171A; margin-bottom:0.3rem; font-size:0.9rem;">Painter & Decorator Blackburn</div>
-        <div style="color:#6A6A69; font-size:0.82rem; line-height:1.6;">Serving Blackburn, Darwen, Accrington, Oswaldtwistle and Hyndburn.</div>
-      </a>
-      <a href="/painter-decorator-lancaster" style="background:#fff; border:1px solid rgba(107,70,245,0.12); border-radius:10px; padding:1.25rem 1.5rem; border-left:3px solid #6B46F5; text-decoration:none; display:block;">
-        <div style="font-weight:500; color:#17171A; margin-bottom:0.3rem; font-size:0.9rem;">Painter & Decorator Lancaster</div>
-        <div style="color:#6A6A69; font-size:0.82rem; line-height:1.6;">Covering Lancaster, Morecambe, Carnforth and the Bay area.</div>
-      </a>
-      <a href="/painter-decorator-chorley" style="background:#fff; border:1px solid rgba(107,70,245,0.12); border-radius:10px; padding:1.25rem 1.5rem; border-left:3px solid #6B46F5; text-decoration:none; display:block;">
-        <div style="font-weight:500; color:#17171A; margin-bottom:0.3rem; font-size:0.9rem;">Painter & Decorator Chorley</div>
-        <div style="color:#6A6A69; font-size:0.82rem; line-height:1.6;">Serving Chorley, Leyland, Bamber Bridge and South Ribble.</div>
-      </a>
-      <a href="/painter-decorator-clitheroe" style="background:#fff; border:1px solid rgba(107,70,245,0.12); border-radius:10px; padding:1.25rem 1.5rem; border-left:3px solid #6B46F5; text-decoration:none; display:block;">
-        <div style="font-weight:500; color:#17171A; margin-bottom:0.3rem; font-size:0.9rem;">Painter & Decorator Clitheroe</div>
-        <div style="color:#6A6A69; font-size:0.82rem; line-height:1.6;">Covering Clitheroe, Ribble Valley, Longridge and surrounding villages.</div>
-      </a>
-      <div style="background:#fff; border:1px solid rgba(107,70,245,0.12); border-radius:10px; padding:1.25rem 1.5rem; border-left:3px solid #6B46F5;">
-        <div style="font-weight:500; color:#17171A; margin-bottom:0.3rem; font-size:0.9rem;">Painter & Decorator Skelmersdale</div>
-        <div style="color:#6A6A69; font-size:0.82rem; line-height:1.6;">Serving Skelmersdale, Ormskirk and West Lancashire.</div>
-      </div>
-    </div>
-
-    <p style="color:#6A6A69; font-size:0.875rem; line-height:1.85; margin-bottom:1.5rem; max-width:720px;">
-      Not sure if we cover your area? Just get in touch — Ibrahim is happy to travel across <strong style="color:#17171A;">Lancashire</strong> and <strong style="color:#17171A;">Greater Manchester</strong> for the right job. Free quotes, no obligation, and you speak directly with the person doing the work.
-    </p>
-    <div style="display:flex; gap:1rem; flex-wrap:wrap;">
-      <a href="#contact" style="display:inline-flex; align-items:center; gap:0.5rem; background:#6B46F5; color:#fff; text-decoration:none; padding:0.875rem 2rem; border-radius:7px; font-size:0.9rem; font-weight:500;">Get a free quote</a>
-      <a href="tel:+447386404885" style="display:inline-flex; align-items:center; gap:0.5rem; border:1px solid rgba(0,0,0,0.12); color:#17171A; text-decoration:none; padding:0.875rem 2rem; border-radius:7px; font-size:0.9rem;">Call Ibrahim direct</a>
+    <p class="seo-lead">Not sure if we cover your area? Get in touch. We travel across <strong>Lancashire</strong>, <strong>Greater Manchester</strong> and <strong>Cardiff</strong> for the right job, with free, no-obligation quotes.</p>
+    <div class="seo-ctas">
+      <a href="#contact" class="btn-primary">Get a free quote</a>
+      <a href="tel:+447307265665" class="btn-outline">Call 07307 265665</a>
     </div>
   </div>
 </section>
-<!-- END SEO Lancashire Cities Block -->
 </main>
 
 <!-- FOOTER -->
 <footer>
-  <a href="https://thefinallayer.uk" class="footer-logo">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" width="520" height="180">
+  <a href="https://thefinallayer.uk" class="footer-logo" aria-label="The Final Layer">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="12 24 426 134" width="426" height="134">
       <rect x="18" y="72" width="108" height="10" rx="5" fill="#E8E2FD"/>
       <rect x="18" y="56" width="88" height="10" rx="5" fill="#C4B5FB"/>
       <rect x="18" y="40" width="108" height="10" rx="5" fill="#6B46F5"/>
@@ -2377,16 +2403,17 @@ footer {
       <path d="M110 94 Q116 104 122 94" fill="#6B46F5"/>
       <text x="148" y="72" font-family="'DM Serif Display', Georgia, serif" font-size="42" font-weight="400" font-style="italic" fill="#17171A" letter-spacing="-0.5">The Final</text>
       <text x="148" y="116" font-family="'DM Serif Display', Georgia, serif" font-size="52" font-weight="400" fill="#6B46F5" letter-spacing="-1">Layer</text>
-      <text x="149" y="142" font-family="'DM Sans', Arial, sans-serif" font-size="13" font-weight="500" fill="#9A9997" letter-spacing="2.5">PAINTER &amp; DECORATOR</text>
+      <text x="149" y="142" font-family="'DM Sans', Arial, sans-serif" font-size="13" font-weight="500" fill="#9A9997" letter-spacing="2.5">PAINTING &amp; DECORATING</text>
       <line x1="149" y1="152" x2="430" y2="152" stroke="#6B46F5" stroke-width="1" opacity="0.3"/>
     </svg>
   </a>
-  <p class="footer-text">© 2026 The Final Layer · Ibrahim Alzoubi · Manchester, Preston & Lancashire</p>
+  <p class="footer-text">© 2026 The Final Layer · Painting &amp; Decorating · Preston, Lancashire, Greater Manchester &amp; Cardiff · 07307 265665</p>
   <ul class="footer-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#work">Work</a></li>
     <li><a href="#services">Services</a></li>
+    <li><a href="#sectors">Commercial</a></li>
+    <li><a href="#work">Our work</a></li>
     <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
     <li><a href="https://www.instagram.com/thefinallayer.uk?igsh=MWx1NmhwdDFrY3JpMg==" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a></li>
   </ul>
@@ -2401,7 +2428,6 @@ footer {
     hamburger.classList.toggle('open', isOpen);
     hamburger.setAttribute('aria-expanded', isOpen);
   });
-  // Close menu when a link is clicked
   mobileMenu.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
       mobileMenu.classList.remove('open');
@@ -2410,11 +2436,34 @@ footer {
     });
   });
 
-  // Contact form — multi-step navigation
+  // Contact form — multi-step with organisation branch
   const form = document.getElementById('contactForm');
   if (form) {
     const steps = Array.from(form.querySelectorAll('.form-step'));
     const progressSteps = Array.from(form.querySelectorAll('.form-progress-step'));
+    const orgBlocks = [document.getElementById('orgFields'), document.getElementById('orgFields2')];
+
+    function isOrg() {
+      const c = form.querySelector('input[name="cf-client"]:checked');
+      return !!c && c.value === 'Company / organisation';
+    }
+    function syncOrg() {
+      const org = isOrg();
+      orgBlocks.forEach(b => { if (b) b.hidden = !org; });
+      const note = document.getElementById('offerNote');
+      if (note) note.hidden = org;
+      const company = document.getElementById('cf-company');
+      if (company) company.required = org;
+    }
+    form.querySelectorAll('input[name="cf-client"]').forEach(r => r.addEventListener('change', syncOrg));
+
+    // "Commercial quote" buttons preselect organisation
+    document.querySelectorAll('[data-client="org"]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const r = form.querySelector('input[name="cf-client"][value="Company / organisation"]');
+        if (r) { r.checked = true; syncOrg(); }
+      });
+    });
 
     function goToStep(stepNum) {
       steps.forEach(s => s.classList.toggle('active', Number(s.dataset.step) === stepNum));
@@ -2431,6 +2480,7 @@ footer {
         const currentStep = btn.closest('.form-step');
         const requiredFields = currentStep.querySelectorAll('[required]');
         for (const field of requiredFields) {
+          if (field.closest('[hidden]')) continue;
           if (!field.checkValidity()) { field.reportValidity(); return; }
         }
         goToStep(Number(currentStep.dataset.step) + 1);
@@ -2439,8 +2489,7 @@ footer {
 
     form.querySelectorAll('.form-step-back').forEach(btn => {
       btn.addEventListener('click', function() {
-        const currentStep = btn.closest('.form-step');
-        goToStep(Number(currentStep.dataset.step) - 1);
+        goToStep(Number(btn.closest('.form-step').dataset.step) - 1);
       });
     });
 
@@ -2450,16 +2499,27 @@ footer {
       btn.textContent = 'Sending...';
       btn.disabled = true;
 
+      const val = id => { const el = document.getElementById(id); return el ? el.value : ''; };
+      const clientField = form.querySelector('input[name="cf-client"]:checked');
       const typeField = form.querySelector('input[name="cf-type"]:checked');
+      const org = isOrg();
       const data = {
+        clientType:  clientField ? clientField.value : 'Not specified',
         projectType: typeField ? typeField.value : 'Not specified',
-        name:    document.getElementById('cf-name').value,
-        phone:   document.getElementById('cf-phone').value,
-        email:   document.getElementById('cf-email').value,
-        address: document.getElementById('cf-address').value || 'Not provided',
-        budget:  document.getElementById('cf-budget').value || 'Not specified',
-        job:     document.getElementById('cf-job').value,
+        name:    val('cf-name'),
+        phone:   val('cf-phone'),
+        email:   val('cf-email'),
+        address: val('cf-address') || 'Not provided',
+        budget:  val('cf-budget') || 'Not specified',
+        job:     val('cf-job'),
       };
+      if (org) {
+        data.company   = val('cf-company');
+        data.role      = val('cf-role') || 'Not provided';
+        data.units     = val('cf-units') || 'Not specified';
+        data.timescale = val('cf-timescale') || 'Not specified';
+        data.purchaseOrder = document.getElementById('cf-po').checked ? 'Yes' : 'No';
+      }
 
       try {
         const res = await fetch('https://formspree.io/f/mbdblowj', {
@@ -2470,15 +2530,16 @@ footer {
         if (res.ok) {
           document.getElementById('formSuccess').classList.add('show');
           form.reset();
+          syncOrg();
           goToStep(1);
         } else {
-          alert('Something went wrong — please email info@thefinallayer.uk directly.');
+          alert('Something went wrong. Please email info@thefinallayer.uk directly.');
         }
       } catch(err) {
-        alert('Something went wrong — please email info@thefinallayer.uk directly.');
+        alert('Something went wrong. Please email info@thefinallayer.uk directly.');
       }
 
-      btn.innerHTML = 'Send message <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      btn.innerHTML = 'Send enquiry <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
       btn.disabled = false;
     });
   }
@@ -2490,29 +2551,6 @@ footer {
   document.querySelector('.hero').querySelectorAll('.fi').forEach((el, i) => {
     setTimeout(() => el.classList.add('vis'), 150 + i * 100);
   });
-
-(function(){
-  var el = document.getElementById('imgCompare');
-  if(!el) return;
-  var overlay = document.getElementById('cmpOverlay');
-  var handle  = document.getElementById('cmpHandle');
-  var active  = false;
-
-  function update(clientX){
-    var r = el.getBoundingClientRect();
-    var pct = Math.min(Math.max((clientX - r.left) / r.width, 0.02), 0.98);
-    overlay.style.width = (pct * 100) + '%';
-    handle.style.left   = (pct * 100) + '%';
-  }
-
-  el.addEventListener('mousedown',  function(e){ active=true; update(e.clientX); e.preventDefault(); });
-  window.addEventListener('mousemove', function(e){ if(active) update(e.clientX); });
-  window.addEventListener('mouseup',   function(){ active=false; });
-  el.addEventListener('touchstart', function(e){ active=true; update(e.touches[0].clientX); },{passive:true});
-  window.addEventListener('touchmove', function(e){ if(active) update(e.touches[0].clientX); },{passive:true});
-  window.addEventListener('touchend',  function(){ active=false; });
-})();
-
 </script>
 
 <script>
@@ -2670,10 +2708,6 @@ document.querySelectorAll('a[target="_blank"]').forEach(function(link) {
 })();
 </script>
 
-<a href="tel:+447386404885" class="sticky-call" aria-label="Call Ibrahim">
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.06 12a19.8 19.8 0 0 1-3-8.59A2 2 0 0 1 3.05 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.09 8.9a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.71A2 2 0 0 1 22 15.92z"/></svg>
-  Call 07386 404 885
-</a>
 
 </body>
 </html>

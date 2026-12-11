@@ -1,4 +1,4 @@
-﻿$base = "C:\Users\alzou\thefinallayer"
+$base = "C:\Users\alzou\thefinallayer"
 
 # ── LOCATION DATA ─────────────────────────────────────────────────────────────
 $locations = @(
@@ -229,7 +229,7 @@ function New-LocationPage {
   $faq3q = "Do you use subcontractors?"
   $faq3a = "No. Every job is carried out personally by Ibrahim Alzoubi. You speak to him directly, get your quote from him, and he is on-site from start to finish - no middlemen, no subcontractors, no surprises."
 
-  $jsonLd = "{`"@context`":`"https://schema.org`",`"@graph`":[{`"@type`":`"LocalBusiness`",`"@id`":`"https://thefinallayer.uk/#business`",`"name`":`"The Final Layer`",`"url`":`"https://thefinallayer.uk`",`"telephone`":`"+447386404885`",`"email`":`"info@thefinallayer.uk`",`"image`":`"https://thefinallayer.uk/og-image.jpg`",`"priceRange`":`"$([char]163)$([char]163)`",`"areaServed`":{`"@type`":`"City`",`"name`":`"$city`"},`"geo`":{`"@type`":`"GeoCoordinates`",`"latitude`":$lat,`"longitude`":$lng},`"address`":{`"@type`":`"PostalAddress`",`"addressLocality`":`"$city`",`"addressRegion`":`"$county`",`"addressCountry`":`"GB`"},`"aggregateRating`":{`"@type`":`"AggregateRating`",`"ratingValue`":`"5`",`"reviewCount`":`"47`",`"bestRating`":`"5`"},`"openingHoursSpecification`":[{`"@type`":`"OpeningHoursSpecification`",`"dayOfWeek`":[`"Monday`",`"Tuesday`",`"Wednesday`",`"Thursday`",`"Friday`"],`"opens`":`"09:00`",`"closes`":`"18:00`"}],`"founder`":{`"@type`":`"Person`",`"name`":`"Ibrahim Alzoubi`"},`"sameAs`":[`"https://www.instagram.com/thefinallayer.uk`"],`"review`":[{`"@type`":`"Review`",`"reviewRating`":{`"@type`":`"Rating`",`"ratingValue`":`"5`"},`"author`":{`"@type`":`"Person`",`"name`":`"$r1a`"},`"reviewBody`":`"$r1t`"},{`"@type`":`"Review`",`"reviewRating`":{`"@type`":`"Rating`",`"ratingValue`":`"5`"},`"author`":{`"@type`":`"Person`",`"name`":`"$r2a`"},`"reviewBody`":`"$r2t`"},{`"@type`":`"Review`",`"reviewRating`":{`"@type`":`"Rating`",`"ratingValue`":`"5`"},`"author`":{`"@type`":`"Person`",`"name`":`"$r3a`"},`"reviewBody`":`"$r3t`"}]},{`"@type`":`"BreadcrumbList`",`"itemListElement`":[{`"@type`":`"ListItem`",`"position`":1,`"name`":`"Home`",`"item`":`"https://thefinallayer.uk`"},{`"@type`":`"ListItem`",`"position`":2,`"name`":`"Painter & Decorator $city`",`"item`":`"$pageUrl`"}]},{`"@type`":`"Service`",`"name`":`"Painter and Decorator $city`",`"provider`":{`"@type`":`"LocalBusiness`",`"name`":`"The Final Layer`"},`"areaServed`":{`"@type`":`"City`",`"name`":`"$city`"},`"serviceType`":`"Painting and Decorating`",`"url`":`"$pageUrl`"},{`"@type`":`"FAQPage`",`"mainEntity`":[{`"@type`":`"Question`",`"name`":`"$faq1q`",`"acceptedAnswer`":{`"@type`":`"Answer`",`"text`":`"$faq1a`"}},{`"@type`":`"Question`",`"name`":`"$faq2q`",`"acceptedAnswer`":{`"@type`":`"Answer`",`"text`":`"$faq2a`"}},{`"@type`":`"Question`",`"name`":`"$faq3q`",`"acceptedAnswer`":{`"@type`":`"Answer`",`"text`":`"$faq3a`"}}]}]}"
+  $jsonLd = "{`"@context`":`"https://schema.org`",`"@graph`":[{`"@type`":`"LocalBusiness`",`"@id`":`"https://thefinallayer.uk/#business`",`"name`":`"The Final Layer`",`"url`":`"https://thefinallayer.uk`",`"telephone`":`"+447307265665`",`"email`":`"info@thefinallayer.uk`",`"image`":`"https://thefinallayer.uk/og-image.jpg`",`"priceRange`":`"$([char]163)$([char]163)`",`"areaServed`":{`"@type`":`"City`",`"name`":`"$city`"},`"geo`":{`"@type`":`"GeoCoordinates`",`"latitude`":$lat,`"longitude`":$lng},`"address`":{`"@type`":`"PostalAddress`",`"addressLocality`":`"$city`",`"addressRegion`":`"$county`",`"addressCountry`":`"GB`"},`"aggregateRating`":{`"@type`":`"AggregateRating`",`"ratingValue`":`"5`",`"reviewCount`":`"47`",`"bestRating`":`"5`"},`"openingHoursSpecification`":[{`"@type`":`"OpeningHoursSpecification`",`"dayOfWeek`":[`"Monday`",`"Tuesday`",`"Wednesday`",`"Thursday`",`"Friday`"],`"opens`":`"09:00`",`"closes`":`"18:00`"}],`"founder`":{`"@type`":`"Person`",`"name`":`"Ibrahim Alzoubi`"},`"sameAs`":[`"https://www.instagram.com/thefinallayer.uk`"],`"review`":[{`"@type`":`"Review`",`"reviewRating`":{`"@type`":`"Rating`",`"ratingValue`":`"5`"},`"author`":{`"@type`":`"Person`",`"name`":`"$r1a`"},`"reviewBody`":`"$r1t`"},{`"@type`":`"Review`",`"reviewRating`":{`"@type`":`"Rating`",`"ratingValue`":`"5`"},`"author`":{`"@type`":`"Person`",`"name`":`"$r2a`"},`"reviewBody`":`"$r2t`"},{`"@type`":`"Review`",`"reviewRating`":{`"@type`":`"Rating`",`"ratingValue`":`"5`"},`"author`":{`"@type`":`"Person`",`"name`":`"$r3a`"},`"reviewBody`":`"$r3t`"}]},{`"@type`":`"BreadcrumbList`",`"itemListElement`":[{`"@type`":`"ListItem`",`"position`":1,`"name`":`"Home`",`"item`":`"https://thefinallayer.uk`"},{`"@type`":`"ListItem`",`"position`":2,`"name`":`"Painter & Decorator $city`",`"item`":`"$pageUrl`"}]},{`"@type`":`"Service`",`"name`":`"Painter and Decorator $city`",`"provider`":{`"@type`":`"LocalBusiness`",`"name`":`"The Final Layer`"},`"areaServed`":{`"@type`":`"City`",`"name`":`"$city`"},`"serviceType`":`"Painting and Decorating`",`"url`":`"$pageUrl`"},{`"@type`":`"FAQPage`",`"mainEntity`":[{`"@type`":`"Question`",`"name`":`"$faq1q`",`"acceptedAnswer`":{`"@type`":`"Answer`",`"text`":`"$faq1a`"}},{`"@type`":`"Question`",`"name`":`"$faq2q`",`"acceptedAnswer`":{`"@type`":`"Answer`",`"text`":`"$faq2a`"}},{`"@type`":`"Question`",`"name`":`"$faq3q`",`"acceptedAnswer`":{`"@type`":`"Answer`",`"text`":`"$faq3a`"}}]}]}"
 
   # ── BUILD HTML ──────────────────────────────────────────────────────────────
   # FIX 9: lang="en-GB"
@@ -302,7 +302,7 @@ function New-LocationPage {
   $html += "  <p class=`"hero-sub`">The Final Layer covers $city and all of $county. Every job is carried out personally by Ibrahim - no subcontractors, no call centres, no middlemen. Skilled hands, honest prices and a finish you will be proud of.</p>`n"
   $html += "  <div class=`"hero-actions`">`n"
   $html += "    <a href=`"https://thefinallayer.uk/#contact`" class=`"btn-primary`">Get a free quote $ARROWSVG</a>`n"
-  $html += "    <a href=`"tel:+447386404885`" class=`"hero-phone`">$PHONESVG 07386 404885</a>`n"
+  $html += "    <a href=`"tel:+447307265665`" class=`"hero-phone`">$PHONESVG 07307 265665</a>`n"
   $html += "  </div>`n"
   $html += "  <div class=`"hero-stats`">`n"
   $html += "    <div><span class=`"stat-num`">4+</span><span class=`"stat-label`">Years experience</span></div>`n"
@@ -348,7 +348,7 @@ function New-LocationPage {
   $html += "      </div>`n"
   $html += "    </div>`n"
   $html += "    <div class=`"area-aside`">`n"
-  $html += "      <div class=`"area-card`"><div class=`"area-card-label`">Call or text</div><div class=`"area-card-value`"><a href=`"tel:+447386404885`" style=`"color:var(--ink);text-decoration:none;font-weight:500;`">07386 404885</a></div></div>`n"
+  $html += "      <div class=`"area-card`"><div class=`"area-card-label`">Call or text</div><div class=`"area-card-value`"><a href=`"tel:+447307265665`" style=`"color:var(--ink);text-decoration:none;font-weight:500;`">07307 265665</a></div></div>`n"
   $html += "      <div class=`"area-card`"><div class=`"area-card-label`">Email</div><div class=`"area-card-value`"><a href=`"mailto:info@thefinallayer.uk`" style=`"color:var(--ink);text-decoration:none;font-weight:500;`">info@thefinallayer.uk</a></div></div>`n"
   $html += "      <div class=`"area-card`"><div class=`"area-card-label`">Hours</div><div class=`"area-card-value`" style=`"font-size:0.85rem;color:var(--muted);`">Mon&#8211;Fri, 9am&#8211;6pm</div></div>`n"
   $html += "      <div class=`"area-card`"><div class=`"area-card-label`">Also serving</div><div class=`"area-card-value`" style=`"font-size:0.85rem;line-height:1.8;`">$nearbyLinksHtml</div></div>`n"
@@ -395,7 +395,7 @@ function New-LocationPage {
   $html += "  <p>Call or message Ibrahim directly. No call centre, no form that goes nowhere. A real person answers and a quote follows the same day.</p>`n"
   $html += "  <div class=`"cta-actions`">`n"
   $html += "    <a href=`"https://thefinallayer.uk/#contact`" class=`"btn-white`">Get a free quote $ARROWSVG</a>`n"
-  $html += "    <a href=`"tel:+447386404885`" class=`"cta-phone`">$PHONESVG 07386 404885</a>`n"
+  $html += "    <a href=`"tel:+447307265665`" class=`"cta-phone`">$PHONESVG 07307 265665</a>`n"
   $html += "  </div>`n"
   $html += "</section>`n"
 

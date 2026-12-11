@@ -84,6 +84,48 @@ const TOPICS = [
   { slug: 'damp-walls-painting-treatment',               title: 'Damp Walls and Painting: How to Treat and Paint Damp Surfaces',                   focus: 'painting damp walls treatment guide UK' },
   { slug: 'eco-friendly-paints-guide',                   title: 'Eco-Friendly Paints: Are They Worth It for Your Home?',                           focus: 'eco friendly paints UK review guide' },
   { slug: 'best-time-year-paint-exterior-uk',            title: 'Best Time of Year to Paint the Exterior of Your House in the UK',                 focus: 'best time paint exterior house UK season' },
+
+  // ── Added Dec 2026: commercial, insurance, Cardiff, new areas ─────────────
+  { slug: 'commercial-decorating-property-managers', title: 'Commercial Decorating for Property Managers: What to Expect', focus: 'commercial decorating property managers UK' },
+  { slug: 'communal-area-painting-blocks-of-flats', title: 'Painting Communal Areas in Blocks of Flats: A Guide for Managing Agents', focus: 'communal area painting flats' },
+  { slug: 'void-property-decorating-landlords', title: 'Void Property Decorating: How to Turn Around a Rental Fast', focus: 'void property decorating landlords' },
+  { slug: 'hmo-decorating-guide-landlords', title: 'HMO Decorating Guide: Durable Finishes for Shared Houses', focus: 'HMO decorating landlords' },
+  { slug: 'end-of-tenancy-redecoration-costs', title: 'End of Tenancy Redecoration: Costs, Timescales and Tips', focus: 'end of tenancy redecoration cost' },
+  { slug: 'letting-agent-maintenance-decorating', title: 'How Letting Agents Can Cut Decorating Costs Across a Portfolio', focus: 'letting agent decorating maintenance' },
+  { slug: 'planned-maintenance-painting-schedule', title: 'Planned Maintenance Painting: How Often Should Buildings Be Redecorated?', focus: 'planned maintenance painting schedule' },
+  { slug: 'office-painting-minimal-disruption', title: 'Office Painting Without Disruption: Evening and Weekend Decorating', focus: 'office painting out of hours' },
+  { slug: 'retail-shop-refurbishment-painting', title: 'Retail Shop Refurbishment: Painting on a Tight Deadline', focus: 'shop refurbishment painting' },
+  { slug: 'school-and-nursery-painting-guide', title: 'Painting Schools and Nurseries: Safe Paints and Holiday Scheduling', focus: 'school nursery painting' },
+  { slug: 'care-home-decorating-guide', title: 'Decorating Care Homes: Colours, Durability and Working Around Residents', focus: 'care home decorating' },
+  { slug: 'restaurant-cafe-painting-guide', title: 'Painting Restaurants and Cafés: Wipeable Finishes for Busy Spaces', focus: 'restaurant cafe painting' },
+  { slug: 'warehouse-industrial-painting-guide', title: 'Warehouse and Industrial Unit Painting: A Practical Guide', focus: 'warehouse painting industrial unit' },
+  { slug: 'choosing-commercial-painting-contractor', title: 'How to Choose a Commercial Painting Contractor', focus: 'commercial painting contractor UK' },
+  { slug: 'rams-method-statements-decorating', title: 'RAMS for Decorating Work: What Clients Should Ask For', focus: 'RAMS decorating method statement' },
+  { slug: 'anti-graffiti-and-hygienic-coatings', title: 'Anti-Graffiti and Hygienic Coatings: When Do You Need Them?', focus: 'anti graffiti coating hygienic paint' },
+  { slug: 'fire-retardant-paint-commercial', title: 'Fire-Retardant Paint: What Building Owners Should Know', focus: 'fire retardant paint commercial buildings' },
+  { slug: 'airless-spray-painting-large-projects', title: 'Airless Spray Painting: Why It Suits Large Projects', focus: 'airless spray painting commercial' },
+  { slug: 'new-build-snagging-decorating', title: 'New Build Snagging and Decorating for Developers', focus: 'new build snagging decorating' },
+  { slug: 'insurance-redecoration-after-water-damage', title: 'Redecorating After Water Damage: The Insurance Claim Process', focus: 'redecoration after water damage insurance' },
+  { slug: 'fire-smoke-damage-redecoration', title: 'Fire and Smoke Damage Redecoration: Stain Blocking and Repainting', focus: 'smoke damage redecoration' },
+  { slug: 'getting-decorating-quote-insurance-claim', title: 'How to Get a Decorating Quote for an Insurance Claim', focus: 'decorating quote insurance claim' },
+  { slug: 'ceiling-water-stain-painting', title: 'How to Paint Over Water Stains on Ceilings', focus: 'paint over water stain ceiling' },
+  { slug: 'painter-decorator-cardiff-guide', title: 'Painter and Decorator in Cardiff: Costs and What to Expect', focus: 'painter decorator Cardiff' },
+  { slug: 'commercial-painting-cardiff', title: 'Commercial Painting in Cardiff: A Guide for Businesses', focus: 'commercial painting Cardiff' },
+  { slug: 'painter-decorator-penarth-barry', title: 'Painter and Decorator in Penarth and Barry', focus: 'painter decorator Penarth Barry' },
+  { slug: 'painter-decorator-newport-guide', title: 'Painter and Decorator in Newport: Local Guide', focus: 'painter decorator Newport' },
+  { slug: 'student-house-painting-cardiff', title: 'Student House Decorating in Cardiff: A Landlord Guide', focus: 'student house decorating Cardiff landlord' },
+  { slug: 'painter-decorator-preston-costs-2026', title: 'Painter and Decorator Costs in Preston [2026 Guide]', focus: 'painter decorator cost Preston' },
+  { slug: 'painter-decorator-wigan-guide', title: 'Painter and Decorator in Wigan: Costs and Advice', focus: 'painter decorator Wigan' },
+  { slug: 'painter-decorator-stockport-guide', title: 'Painter and Decorator in Stockport: Local Guide', focus: 'painter decorator Stockport' },
+  { slug: 'painter-decorator-leyland-guide', title: 'Painter and Decorator in Leyland and South Ribble', focus: 'painter decorator Leyland' },
+  { slug: 'painter-decorator-lytham-st-annes', title: 'Painter and Decorator in Lytham St Annes', focus: 'painter decorator Lytham St Annes' },
+  { slug: 'painter-decorator-ormskirk-skelmersdale', title: 'Painter and Decorator in Ormskirk and Skelmersdale', focus: 'painter decorator Ormskirk Skelmersdale' },
+  { slug: 'preparing-home-for-decorator-visit', title: 'How to Prepare Your Home Before the Decorator Arrives', focus: 'prepare home for decorator' },
+  { slug: 'winter-interior-painting-uk', title: 'Can You Paint in Winter? Interior Decorating in the Colder Months', focus: 'painting in winter UK' },
+  { slug: 'mould-resistant-paint-guide', title: 'Mould-Resistant Paint: Does It Work?', focus: 'mould resistant paint UK' },
+  { slug: 'upvc-door-window-painting', title: 'Can You Paint uPVC Doors and Windows?', focus: 'painting uPVC doors windows' },
+  { slug: 'kitchen-cabinet-spray-painting', title: 'Kitchen Cabinet Spray Painting: Costs and Results', focus: 'kitchen cabinet spray painting cost' },
+  { slug: 'masonry-paint-guide-uk', title: 'Masonry Paint Guide: Choosing the Right Exterior Paint for UK Weather', focus: 'best masonry paint UK' },
 ];
 
 // ── SVG constants (match location pages exactly) ──────────────────────────────
@@ -380,7 +422,7 @@ ${nav()}
       <h3>Get an accurate price for your job</h3>
       <p>Ibrahim at The Final Layer covers Manchester and Lancashire. Call or message for a free, no-obligation quote &mdash; same day response.</p>
       <a href="https://thefinallayer.uk/#contact" class="btn-primary" style="font-size:0.875rem;padding:0.75rem 1.5rem;width:100%;justify-content:center;margin-bottom:0.75rem;">Get a free quote ${ARROW}</a>
-      <a href="tel:+447386404885" style="display:flex;align-items:center;justify-content:center;gap:0.4rem;font-size:0.85rem;color:var(--muted);text-decoration:none;">${PHONE} 07386 404885</a>
+      <a href="tel:+447307265665" style="display:flex;align-items:center;justify-content:center;gap:0.4rem;font-size:0.85rem;color:var(--muted);text-decoration:none;">${PHONE} 07307 265665</a>
     </div>
     <div class="sidebar-card">
       <span class="sidebar-label">About Ibrahim</span>
@@ -400,7 +442,7 @@ ${nav()}
   <p>No call centres, no contact forms. Ibrahim answers directly and gets you a quote the same day.</p>
   <div class="cta-actions">
     <a href="https://thefinallayer.uk/#contact" class="btn-white">Get a free quote ${ARROW}</a>
-    <a href="tel:+447386404885" class="cta-phone">${PHONE} 07386 404885</a>
+    <a href="tel:+447307265665" class="cta-phone">${PHONE} 07307 265665</a>
   </div>
 </section>
 </main>
@@ -465,7 +507,7 @@ ${nav()}
   <p>Call or message Ibrahim directly for a free, no-obligation quote. Same day response, honest prices.</p>
   <div class="cta-actions">
     <a href="https://thefinallayer.uk/#contact" class="btn-white">Get a free quote ${ARROW}</a>
-    <a href="tel:+447386404885" class="cta-phone">${PHONE} 07386 404885</a>
+    <a href="tel:+447307265665" class="cta-phone">${PHONE} 07307 265665</a>
   </div>
 </section>
 </main>
@@ -504,7 +546,7 @@ async function main() {
     max_tokens: 2048,
     messages: [{
       role: 'user',
-      content: `Write an SEO blog article for "The Final Layer", a painter and decorator serving Manchester and Lancashire (owner: Ibrahim Alzoubi, tel: 07386 404885, website: thefinallayer.uk).
+      content: `Write an SEO blog article for "The Final Layer", a painting and decorating company serving homeowners, landlords, property managers and businesses across Lancashire, Greater Manchester, the North West and Cardiff (founder: Ibrahim Alzoubi, tel: 07307 265665, website: thefinallayer.uk).
 
 Topic: "${topic.title}"
 Target keyword: "${topic.focus}"
@@ -526,9 +568,10 @@ Return ONLY valid JSON — no text before or after the JSON block:
 Requirements:
 - 4-5 sections with substantive content (2-3 paragraphs each)
 - Exactly 4 FAQs
-- Target Manchester and Lancashire audiences
+- Target the audience and area named in the topic; otherwise Lancashire, Greater Manchester and the North West
 - Mention The Final Layer or Ibrahim naturally in 1-2 sections only
-- Include specific price estimates where relevant (write as GBP200 or similar — no pound sign)
+- Include general UK market price ranges where relevant (write as GBP200 or similar — no pound sign); describe them as typical market prices, never as The Final Layer's own prices
+- Never invent facts about The Final Layer: no statistics, percentages, guarantees, warranties, accreditations, team size, years of experience or specific prices attributed to the business
 - UK English, honest and helpful tone
 - Plain text only in all content fields`
     }]
@@ -539,7 +582,8 @@ Requirements:
     const raw   = msg.content[0].text.trim();
     const start = raw.indexOf('{');
     const end   = raw.lastIndexOf('}') + 1;
-    data = JSON.parse(raw.slice(start, end));
+    // Model writes "GBP200" to keep JSON safe; show a proper pound sign on the page
+    data = JSON.parse(raw.slice(start, end).replace(/GBP ?(?=\d)/g, '£'));
   } catch (err) {
     console.error('JSON parse failed:', err.message);
     console.error(msg.content[0].text);
